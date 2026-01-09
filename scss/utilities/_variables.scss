@@ -1,0 +1,35 @@
+/*********************************
+*  Color Variables
+**********************************/
+
+:root {
+  --White: #ffffff;
+  --Black: #000000;
+  --EC---Blue---Dark: #0e1a34;
+  --EC---Blue---Light: #0e59a0;
+  --EC---Blue---Outline: #d0dde6;
+  --EC---Light: #7888a9;
+  --Message---Danger---Text: #a30e0c;
+  --EC-Blue-Gradient: linear-gradient(180deg, #0e59a0 0%, #193060 100%);
+  --EC-ligh-Blue-Gradient: linear-gradient(180deg, #378cdc 0%, #61aaef 100%);
+  --EC---Red: #f3003a;
+  --EC---Background: #f3f7fa;
+
+  --Message---Warning---Secondary: #fffbeb;
+  --Message---Warning---Primary: #e5a000;
+  --Message---Warning---Text: #975102;
+
+  --Message---Positive---Secondary: #ebffee;
+  --Message---Positive---Primary: #14ae5c;
+  --Message---Positive---Text: #02542d;
+}
+
+/* Bootstrap Break Points */
+$grid-breakpoints: (
+  xs: 0,
+  sm: 576px,
+  md: 768px,
+  lg: 992px,
+  xl: 1200px,
+  xxl: 1400px,
+);

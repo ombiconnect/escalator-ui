@@ -1,0 +1,35 @@
+/**************************************************
+* Message  
+***************************************************/
+.message {
+  padding: 4px 8px;
+  border-radius: 4px;
+  display: inline-flex;
+  align-items: center;
+  [class^="icon-ec"],
+  [class*=" icon-ec"] {
+    font-size: 14px;
+  }
+  &.small {
+    [class^="icon-ec"],
+    [class*=" icon-ec"] {
+      font-size: 12px;
+    }
+  }
+  &.ec-warning {
+    border: 1px solid var(--Message---Warning---Primary);
+    color: var(--Message---Warning---Text);
+    background-color: var(--Message---Warning---Secondary);
+  }
+  &.ec-success {
+    border: 1px solid var(--Message---Positive---Primary);
+    color: var(--Message---Positive---Text);
+    background-color: var(--Message---Positive---Secondary);
+  }
+  &.ec-dark {
+    padding: 4px 4px;
+    border: 1px solid var(--EC---Blue---Outline);
+    color: var(--EC---Blue---Dark);
+    background-color: var(--EC---Blue---Outline);
+  }
+}

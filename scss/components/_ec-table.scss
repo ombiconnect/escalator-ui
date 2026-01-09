@@ -1,0 +1,104 @@
+/**************************************************
+* EC Table
+***************************************************/
+.ec-table {
+  // border-collapse: collapse;
+  border: 1px solid var(--EC---Blue---Outline);
+
+  border-collapse: separate;
+  border-spacing: 0;
+  border-radius: 4px;
+  overflow: hidden;
+  // border: 1px solid #ccc;
+  thead th {
+    border-radius: 4px 4px 0px 0px;
+    // border-top: 1px solid var(--EC---Blue---Outline);
+    border-bottom: 1px solid var(--EC---Blue---Outline);
+    padding: 20px 24px;
+    background-color: var(--EC---Background);
+  }
+  tbody td {
+    border-bottom: 1px solid var(--EC---Blue---Outline);
+    padding: 20px 24px;
+  }
+  [class^="icon-ec"],
+  [class*=" icon-ec"] {
+    font-size: 20px;
+  }
+  .icon-ec-edit,
+  .icon-ec-deleted,
+  .icon-ec-unlock,
+  .icon-ec-key {
+    &.text-primary-light {
+      transition: all 0.3s linear;
+      &:hover {
+        color: var(--EC---Blue---Dark);
+      }
+    }
+  }
+  .icon-ec-key {
+    font-size: 14px;
+    &::before {
+      color: var(--EC---Blue---Light);
+    }
+  }
+  .locked {
+    .text-primary-dark {
+      color: var(--EC---Light);
+    }
+  }
+  tfoot td {
+    background-color: var(--EC---Background);
+  }
+}
+
+.ec-table-timesheet-view {
+  border-collapse: separate;
+  border: 1px solid var(--EC---Blue---Outline);
+  table-layout: fixed;
+  border-radius: 4px;
+  overflow: hidden;
+
+  .icon-ec-call,
+  .icon-ec-wa,
+  .icon-ec-meal,
+  .icon-ec-edit,
+  .icon-ec-breakfast {
+    font-size: 18px;
+  }
+  .icon-ec-edit {
+    &::before {
+      background-color: var(--White);
+    }
+  }
+
+  tr {
+    td {
+      border-bottom: 1px solid var(--EC---Blue---Outline);
+      vertical-align: middle;
+      border-right: 1px solid var(--EC---Blue---Outline);
+      &:first-child {
+        padding: 24px;
+        background: var(--EC---Background);
+        width: 140px;
+      }
+      &:nth-child(2) {
+        max-width: 739px;
+      }
+      &:nth-child(3) {
+        width: 113px;
+      }
+      &:nth-child(4) {
+        width: 80px;
+      }
+      &:last-child {
+        border-right: none;
+      }
+    }
+    &:last-child {
+      td {
+        border-bottom: none;
+      }
+    }
+  }
+}

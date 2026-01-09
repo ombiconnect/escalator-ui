@@ -1,0 +1,89 @@
+/**************************************
+*
+* Margin, Padding, Gaps Classes
+*
+***************************************/
+
+/**************************************
+*
+* Padding Classes
+*
+***************************************/
+
+// Padding all side
+.padding-trbl-8 {
+  padding: 8px;
+}
+
+.padding-trbl-12 {
+  padding: 12px;
+}
+.padding-trbl-16 {
+  padding: 16px;
+}
+.padding-trbl-24 {
+  padding: 24px;
+}
+
+// Padding top bottom
+.padding-tb-16 {
+  padding: 16px 0px;
+}
+
+.padding-tb-18 {
+  padding: 18px 0px;
+}
+.padding-tb-48 {
+  padding: 48px 0px;
+}
+
+// Padding left and right
+.padding-lr-28 {
+  padding: 0px 28px;
+}
+
+/**************************************
+*
+* Gap Classes
+*
+***************************************/
+.gap-4 {
+  gap: 4px;
+}
+.gap-6 {
+  gap: 6px;
+}
+.gap-8 {
+  gap: 8px;
+}
+.gap-10 {
+  gap: 10px;
+}
+.gap-12 {
+  gap: 12px;
+}
+.gap-16 {
+  gap: 16px;
+}
+
+.gap-24 {
+  gap: 24px;
+}
+.gap-32 {
+  gap: 32px;
+}
+.gap-40 {
+  gap: 40px;
+}
+.gap-48 {
+  gap: 48px;
+}
+
+/**************************************
+*
+* Border
+*
+***************************************/
+.border-bottom-1 {
+  border-bottom: 1px solid var(--EC--Background);
+}

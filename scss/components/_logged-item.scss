@@ -1,0 +1,64 @@
+/**************************************************
+* Logged Item  
+***************************************************/
+.logged-item {
+  padding: 16px;
+  background-color: var(--EC---Background);
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  position: relative;
+  border-radius: 4px;
+  &::before {
+    content: "";
+    width: 6px;
+    height: 100%;
+    left: 0px;
+    top: 0px;
+    position: absolute;
+    border-radius: 4px 0px 0px 4px;
+  }
+  &.light {
+    &::before {
+      background-color: var(--EC---Blue---Light);
+    }
+  }
+  &.dark {
+    &::before {
+      background: var(--EC-Blue-Gradient);
+    }
+  }
+  &.light-gradient {
+    &::before {
+      background: var(--EC-ligh-Blue-Gradient);
+    }
+  }
+  &.outline {
+    &::before {
+      background: var(--EC---Blue---Outline);
+    }
+  }
+  &__heading {
+    font-family: $ivy-style-sans;
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 100%; /* 18px */
+    letter-spacing: -0.018px;
+  }
+}
+
+/* iPhone Icon Issue fixes */
+/* Override for iPhone and Mac Safari browsers */
+@supports (-webkit-touch-callout: none) {
+  @media screen and (max-width: 1440px) {
+    .logged-item {
+      .icon-ec-location-dot {
+        margin-top: 3px;
+      }
+      .icon-ec-cup {
+        margin-top: 3px;
+      }
+    }
+  }
+}

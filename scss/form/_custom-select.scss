@@ -1,0 +1,47 @@
+/**********************************
+* Custom Select
+* *********************************/
+.custom-select {
+  position: relative;
+  width: 100%;
+  border: 1px solid var(--EC---Blue---Outline);
+  border-radius: 4px;
+  cursor: pointer;
+  background-color: --var(--White);
+  color: var(--EC---Blue---Dark);
+  background-image: url("../fonts/icons/ec-dropdown.svg"); /* Replace with your icon */
+  background-repeat: no-repeat;
+  background-position: right 10px center; /* Adjust icon position */
+  background-size: 22px;
+  &.active {
+    .options {
+      display: block;
+    }
+  }
+  .selected {
+    padding: 16px;
+  }
+  .options {
+    display: none;
+    position: absolute;
+    width: 100%;
+    background-color: var(--White);
+    border: 1px solid var(--EC---Blue---Outline);
+    z-index: 10;
+    border-radius: 4px;
+    left: 0px;
+    top: 56px;
+
+    /* Drop Shadow */
+    box-shadow: 0px 2px 7px 0px rgba(0, 0, 0, 0.12);
+  }
+  .option {
+    padding: 16px;
+    cursor: pointer;
+    color: var(--EC---Blue---Dark);
+    @include transition;
+    &:hover {
+      background-color: var(--EC---Background);
+    }
+  }
+}

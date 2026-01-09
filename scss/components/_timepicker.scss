@@ -1,0 +1,37 @@
+/**************************************************
+* Time Picker
+***************************************************/
+.time-picker {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+
+  .timepicker-dropdown {
+    width: 96px;
+    height: 56px;
+    display: flex;
+    padding: 16px;
+    align-items: center;
+    gap: 18px;
+    border-radius: 4px;
+    border: 1px solid var(--EC---Blue---Outline);
+    // background: var(--White);
+    position: relative;
+    appearance: none;
+    color: var(--EC---Blue---Light);
+    &:focus {
+      outline: none;
+    }
+
+    // -webkit-appearance: none; // Removes default dropdown arrow in WebKit browsers
+    // -moz-appearance: none; // Removes default dropdown arrow in Firefox
+    // appearance: none; // Removes default dropdown arrow
+  }
+
+  /* Iphone Issue Fixes */
+  @supports (-webkit-font-smoothing: auto) or (-moz-osx-font-smoothing: auto) {
+    .timepicker-dropdown {
+      color: var(--EC---Blue---Light);
+    }
+  }
+}

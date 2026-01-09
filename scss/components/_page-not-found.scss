@@ -1,0 +1,15 @@
+/**************************************************
+* Loader
+***************************************************/
+.page-not-found {
+  background: var(--EC-Blue-Gradient);
+  height: 100vh;
+  display: flex;
+  h1 {
+    font-size: 48px;
+  }
+  .icon-ec-search {
+    font-size: 48px;
+    color: var(--White);
+  }
+}

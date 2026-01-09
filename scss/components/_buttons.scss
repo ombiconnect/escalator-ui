@@ -1,0 +1,175 @@
+/**************************************************
+* Buttons   
+***************************************************/
+.es-button {
+  height: 56px;
+  padding: 0px 24px;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  align-self: stretch;
+  border-radius: 5px;
+  background: var(--EC-Blue-Gradient);
+  transition: background 0.4s ease-in-out;
+  .icon-ec-left-arrow,
+  .icon-ec-right-arrow {
+    font-size: 20px;
+  }
+  &.w-159-5 {
+    width: 159.5px;
+  }
+  &:hover {
+    background: linear-gradient(180deg, #0d3b70 0%, #061d45 100%); /* Subtle gradient instead of solid color */
+  }
+}
+
+.ec-arrow-btn {
+  padding: 8px;
+  width: 40px;
+  height: 40px;
+  border: 1px solid var(--White);
+  border-radius: 4px;
+  display: inline-block;
+  [class^="icon-ec"],
+  [class*=" icon-ec"] {
+    &::before {
+      font-size: 20px;
+    }
+  }
+}
+
+.ec-day-btn {
+  padding: 8px;
+  width: 40px;
+  height: 40px;
+  border: 1px solid var(--White);
+  border-radius: 4px;
+  display: flex;
+  transition: all 0.3s linear;
+  &:hover {
+    background-color: var(--EC---Blue---Dark);
+  }
+  &.active {
+    background-color: var(--EC---Blue---Dark);
+  }
+}
+
+.ec-white-btn {
+  display: inline-flex;
+  padding: 13px;
+  justify-content: center;
+  align-items: center;
+  gap: 13px;
+  text-decoration: none;
+  background-color: var(--White);
+  border-radius: 4px;
+  .bodyBold {
+    line-height: 1;
+  }
+  .text-primary-light {
+    width: 12.5px;
+  }
+  .icon-ec-right-arrow {
+    font-size: 18px;
+  }
+}
+.ec-secondary-btn {
+  height: 56px;
+  width: 159.5px;
+  display: inline-flex;
+  padding: 13px;
+  justify-content: center;
+  align-items: center;
+  gap: 13px;
+  text-decoration: none;
+  background-color: var(--EC---Background);
+  border-radius: 4px;
+  transition: all 0.5s linear;
+  &:hover {
+    background-color: var(--EC---Blue---Outline);
+  }
+  &.active {
+    background-color: var(--EC---Blue---Dark);
+    .text-primary-dark {
+      color: var(--White);
+    }
+  }
+}
+
+.ec-add-time-btn {
+  margin: 16px;
+  width: 56px;
+  height: 56px;
+  background: var(--EC-Blue-Gradient);
+  border-radius: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  &.fixed {
+    position: absolute;
+    left: 50%;
+    bottom: 40px;
+    transform: translateX(-50%);
+  }
+  /* Iphone Issue Fixes */
+  @supports (-webkit-font-smoothing: auto) or (-moz-osx-font-smoothing: auto) {
+    &.fixed {
+      bottom: 80px;
+    }
+  }
+  .icon-ec-plus {
+    font-size: 18px;
+    color: var(--White);
+  }
+  .icon-ec-close {
+    font-size: 24px;
+    &:before {
+      color: var(--White);
+    }
+  }
+  &:hover {
+    cursor: pointer;
+  }
+}
+
+.ec-time-btn-primary {
+  display: inline-flex;
+  height: 90px;
+  width: 98px;
+  padding: 0px 24px;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-decoration: none;
+  gap: 8px;
+  flex: 1 0 0;
+  border-radius: 5px;
+  border: 1px solid var(--EC---Blue---Outline);
+  background: var(--EC---Background);
+  [class^="icon-ec"],
+  [class*=" icon-ec"] {
+    &::before {
+      font-size: 18px;
+    }
+  }
+}
+
+.ec-time-btn-secondary {
+  display: inline-flex;
+  height: 50px;
+  padding: 0px 8px;
+  justify-content: center;
+  align-items: center;
+  text-decoration: none;
+  gap: 8px;
+  flex: 1 0 0;
+  border-radius: 5px;
+  border: 1px solid var(--EC---Blue---Outline);
+  background: var(--EC---Background);
+  [class^="icon-ec"],
+  [class*=" icon-ec"] {
+    &::before {
+      font-size: 18px;
+    }
+  }
+}

@@ -1,0 +1,77 @@
+/**************************************************
+* Main Content 
+***************************************************/
+.main-content {
+  padding: 48px;
+  flex: 1;
+  background-color: var(--White);
+  .header {
+    display: flex;
+    justify-content: space-between;
+    height: 71px;
+  }
+  .search-form {
+    height: 128px;
+    padding: 24px 0px;
+    display: flex;
+    align-items: flex-end;
+    // justify-content: flex-end;
+    .table-controls {
+      display: flex;
+      gap: 16px;
+      .entries-selector {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        select {
+          padding: 11.5px 16px;
+          width: 80px;
+          height: 40px;
+          border-radius: 4px;
+        }
+      }
+      .search-box {
+        padding: 11px 16px;
+        outline: none;
+        width: 221px;
+        border-radius: 4px;
+        &::placeholder {
+          color: var(--EC---Light);
+        }
+        &__wrapper {
+          padding-right: 16px;
+          display: flex;
+          gap: 18px;
+          align-items: center;
+          border-radius: 4px;
+          border: 1px solid var(--EC---Blue---Outline);
+          .icon-ec-search {
+            font-size: 24px;
+          }
+        }
+      }
+    }
+    &__calendar {
+      border: 1px solid var(--EC---Blue---Outline);
+      border-radius: 4px;
+      height: 40px;
+    }
+    .icon-ec-calendar {
+      font-size: 16px;
+    }
+    .es-button {
+      width: 40px;
+      height: 40px;
+    }
+  }
+
+  .icon-ec-status-pending {
+    animation: rotate-icon 2s linear infinite;
+    display: inline-block; /* Ensures the element respects the animation */
+  }
+  .icon-ec-view {
+    &:hover {
+      cursor: pointer;
+    }
+  }
+}

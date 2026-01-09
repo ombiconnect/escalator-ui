@@ -1,0 +1,27 @@
+/*********************************
+*   Search popup
+**********************************/
+.popup {
+  width: 100%;
+  margin: 0 auto;
+  top: 50%;
+  left: 50%;
+  position: fixed;
+  transform: translate(-50%, -50%);
+  z-index: 100;
+  display: none;
+  padding: 0 16px;
+  &.open {
+    display: block;
+  }
+  &-backdrop {
+    position: fixed;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    z-index: 99;
+    background-color: #444444;
+    opacity: 0.5;
+  }
+}

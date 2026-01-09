@@ -1,0 +1,733 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+    <title>Escalator Components</title>
+    <!-- <link rel="icon" type="image/x-icon" href="../dist/images/favicon.png" /> -->
+    <link type="text/css" href="../dist/vendors/owlcarousel/dist/assets/owl.carousel.min.css" rel="stylesheet" />
+    <link type="text/css" href="../dist/vendors/owlcarousel/dist/assets/owl.theme.default.css" rel="stylesheet" />
+    <link type="text/css" href="../dist/css/styles.min.css" rel="stylesheet" />
+  </head>
+
+  <body>
+    <div class="wrapper">
+      <main>
+        <div class="container">
+          <div class="row">
+            <div class="col-sm-12">
+              <h1 class="text-center my-4">Typography</h1>
+            </div>
+            <div class="col-sm-12">
+              <h1>Heading One</h1>
+              <h2>Heading Two</h2>
+              <p class="body">This is Body</p>
+              <p class="bodyBold">This is Body Bold</p>
+              <p class="bodySmall">This is Body Small</p>
+              <p class="bodySmallBold">This is Body Small Bold</p>
+              <p class="bodyExtraSmall">This is Body Extra Small</p>
+            </div>
+            <div class="col-sm-12">
+              <h1 class="text-center my-4">Text Colors</h1>
+            </div>
+            <div class="col-sm-12">
+              <h2 class="text-primary-dark">Sample Text Primary Dark</h2>
+              <h2 class="text-primary-light">Sample Text Primary Light</h2>
+              <h2 class="text-invalid">Sample Text Invalid</h2>
+              <h2 class="text-ec-warning">Sample Text Warning</h2>
+              <h2 class="text-ec-success">Sample Text Success</h2>
+            </div>
+          </div>
+          <div class="row">
+            <div class="col-sm-12">
+              <h1 class="text-center my-4">Messages</h1>
+            </div>
+            <div class="col-sm-12">
+              <div class="message ec-warning mt-4">
+                <p class="d-flex gap-8 align-items-center my-2">
+                  <span class="icon-ec-exp"> </span>
+                  <span class="bodySmallBold">Timesheet submitted</span>
+                </p>
+              </div>
+              <div class="message ec-success mt-4">
+                <p class="d-flex gap-8 align-items-center my-2">
+                  <span class="icon-ec-tick"> </span>
+                  <span class="bodySmallBold">Site time successfully added</span>
+                </p>
+              </div>
+              <div class="message ec-dark">
+                <p class="d-flex gap-8 align-items-center">
+                  <span class="icon-ec-escalator-test"> </span>
+                  <span class="bodySmallBold">Please add a 30 min break</span>
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="row">
+            <div class="col-sm-12">
+              <h1 class="text-center my-4">Buttons</h1>
+            </div>
+            <div class="col-sm-12">
+              <a href="javascript:;" class="es-button bodyBold text-white text-decoration-none d-inline-flex"> Button </a>
+              <a href="javascript:;" class="es-button bodyBold text-white text-decoration-none d-inline-flex w-159-5"> Add </a>
+              <a href="javascript:;" class="ec-secondary-btn">
+                <span class="bodySmallBold text-primary-dark">Submit</span>
+              </a>
+            </div>
+            <div class="col-sm-12">
+              <div class="col-sm-12">
+                <h1 class="text-center my-4">Radio Buttons</h1>
+              </div>
+              <div class="d-flex gap-48 my-5">
+                <div class="d-flex gap-16 align-itmes-center">
+                  <label class="form-check-label body" for="exampleRadios1"> Half Day </label>
+                  <input class="form-check-input mt-0" type="radio" name="exampleRadios" id="exampleRadios1" value="option1" />
+                </div>
+                <div class="d-flex gap-16 align-itmes-center">
+                  <label class="form-check-label body" for="exampleRadios2"> Full Day </label>
+                  <input class="form-check-input mt-0" type="radio" name="exampleRadios" id="exampleRadios2" value="option2" />
+                </div>
+              </div>
+            </div>
+            <div class="col-sm-12 bg-primary p-2">
+              <a href="javascript:;" class="ec-arrow-btn text-decoration-none">
+                <span class="icon-ec-left-arrow text-white"></span>
+              </a>
+              <a href="javascript:;" class="ec-arrow-btn text-decoration-none">
+                <span class="icon-ec-right-arrow text-white"></span>
+              </a>
+              <a href="javascript:;" class="ec-day-btn text-decoration-none"><span class="m-auto text-white bodyBold"> 1</span></a>
+              <a href="javascript:;" class="ec-white-btn">
+                <span class="bodySmallBold text-primary-dark lh-1">Submit</span>
+                <span class="icon-ec-right-arrow text-primary-light"></span>
+              </a>
+            </div>
+            <div class="col-sm-12">
+              <a href="javascript:;" class="ec-time-btn-primary">
+                <span class="icon-ec-travel-car"></span>
+                <span class="bodyBold text-primary-dark">Travel</span>
+              </a>
+              <a href="javascript:;" class="ec-time-btn-primary">
+                <span class="icon-ec-cup-v1"></span>
+                <span class="bodyBold text-primary-dark">Break</span>
+              </a>
+              <a href="javascript:;" class="ec-time-btn-primary">
+                <span class="icon-ec-location-dot"></span>
+                <span class="bodyBold text-primary-dark">Site</span>
+              </a>
+              <a href="javascript:;" class="ec-time-btn-secondary">
+                <span class="icon-ec-holiday"></span>
+                <span class="bodyBold text-primary-dark">Holiday</span>
+              </a>
+              <a href="javascript:;" class="ec-time-btn-secondary">
+                <span class="icon-ec-sickness"></span>
+                <span class="bodyBold text-primary-dark">Sickness</span>
+              </a>
+              <a href="javascript:;" class="ec-time-btn-secondary">
+                <span class="icon-ec-unpaid"></span>
+                <span class="bodyBold text-primary-dark">Unpaid leave</span>
+              </a>
+              <a href="javascript:;" class="ec-time-btn-secondary">
+                <span class="icon-ec-standby"></span>
+                <span class="bodyBold text-primary-dark">Standby</span>
+              </a>
+            </div>
+            <div class="col-sm-12">
+              <div class="ec-add-time-btn mx-auto">
+                <span class="icon-ec-plus"></span>
+              </div>
+              <div class="ec-add-time-btn mx-auto">
+                <span class="icon-ec-close"></span>
+              </div>
+            </div>
+          </div>
+          <div class="row">
+            <div class="col-sm-12">
+              <h1 class="text-center my-4">Pop Ups - add time</h1>
+            </div>
+            <div class="col-sm-12">
+              <div class="add-time position-static" id="add-time">
+                <div class="d-flex flex-column gap-40">
+                  <h2 class="d-flex align-items-center gap-8 text-primary-dark">
+                    Add time <span class="icon-ec-timeshieet text-primary-light"></span>
+                  </h2>
+                  <div class="d-flex gap-24">
+                    <a href="javascript:;" class="ec-time-btn-primary" id="add-time-travel">
+                      <span class="icon-ec-travel-car"></span>
+                      <span class="bodyBold text-primary-dark">Travel</span>
+                    </a>
+                    <a href="javascript:;" class="ec-time-btn-primary" id="add-time-break">
+                      <span class="icon-ec-cup-v1"></span>
+                      <span class="bodyBold text-primary-dark">Break</span>
+                    </a>
+                    <a href="javascript:;" class="ec-time-btn-primary" id="add-time-site">
+                      <span class="icon-ec-location-dot"></span>
+                      <span class="bodyBold text-primary-dark">Site</span>
+                    </a>
+                  </div>
+                  <div class="d-flex gap-24 flex-wrap">
+                    <a href="javascript:;" class="ec-time-btn-secondary" id="add-time-holiday">
+                      <span class="icon-ec-holiday"></span>
+                      <span class="bodyBold text-primary-dark">Holiday</span>
+                    </a>
+                    <a href="javascript:;" class="ec-time-btn-secondary" id="add-time-sickness">
+                      <span class="icon-ec-sickness"></span>
+                      <span class="bodyBold text-primary-dark">Sickness</span>
+                    </a>
+                    <a href="javascript:;" class="ec-time-btn-secondary" id="add-time-unpaid-leave">
+                      <span class="icon-ec-unpaid"></span>
+                      <span class="bodyBold text-primary-dark">Unpaid leave</span>
+                    </a>
+                    <a href="javascript:;" class="ec-time-btn-secondary" id="add-time-standby">
+                      <span class="icon-ec-standby"></span>
+                      <span class="bodyBold text-primary-dark">Standby</span>
+                    </a>
+                  </div>
+                </div>
+                <div class="ec-add-time-btn mx-auto">
+                  <span class="icon-ec-close"></span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="row">
+            <div class="col-sm-12">
+              <h1 class="text-center my-4">Pop Ups - Travel</h1>
+            </div>
+            <div class="col-sm-12">
+              <div class="add-time-travel position-static" id="add-time-travel">
+                <div class="add-time-travel__inner">
+                  <h2 class="d-flex align-items-center gap-8 text-primary-dark">
+                    <span>Travel</span>
+                    <span class="icon-ec-travel-car text-primary-light"></span>
+                  </h2>
+                  <div class="d-flex gap-16">
+                    <div class="d-flex gap-16 flex-column">
+                      <div class="time-picker">
+                        <p class="bodySmallBold">Start time</p>
+                        <div class="d-flex gap-8" id="addStartTimeTravel"></div>
+                      </div>
+                      <div class="time-picker">
+                        <p class="bodySmallBold">Finish time</p>
+                        <div class="d-flex gap-8" id="addEndTimeTravel"></div>
+                        <p class="text-invalid bodyExtraSmall fw-700">Finish time must be after start time.</p>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="d-flex justify-content-between">
+                    <a href="javascript:;" class="ec-secondary-btn" data-action="add-time-cancel">
+                      <span class="bodySmallBold text-primary-dark">Cancel</span>
+                    </a>
+                    <a href="javascript:;" class="es-button bodyBold text-white text-decoration-none d-inline-flex w-159-5"> Add </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="row">
+            <div class="col-sm-12">
+              <h1 class="text-center my-4">Pop Ups - Break</h1>
+            </div>
+            <div class="col-sm-12">
+              <div class="add-time-break position-static" id="add-time-break">
+                <div class="add-time-break__inner">
+                  <h2 class="d-flex align-items-center gap-8 text-primary-dark">
+                    <span>Break</span>
+                    <span class="icon-ec-cup-v1 text-primary-light"></span>
+                  </h2>
+                  <div class="d-flex gap-16 flex-column">
+                    <div class="time-picker">
+                      <p class="bodySmallBold">Start time</p>
+                      <div class="d-flex gap-8" id="addStartTimeBreak"></div>
+                    </div>
+                    <div class="time-picker">
+                      <p class="bodySmallBold">Finish time</p>
+                      <div class="d-flex gap-8" id="addEndTimeBreak"></div>
+                      <p class="text-invalid bodyExtraSmall fw-700">Finish time must be after start time.</p>
+                    </div>
+                  </div>
+                  <div class="d-flex justify-content-between">
+                    <a href="javascript:;" class="ec-secondary-btn" data-action="add-time-cancel">
+                      <span class="bodySmallBold text-primary-dark">Cancel</span>
+                    </a>
+                    <a href="javascript:;" class="es-button bodyBold text-white text-decoration-none d-inline-flex w-159-5"> Add </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="row">
+            <div class="col-sm-12">
+              <h1 class="text-center my-4">Pop Ups - Site</h1>
+            </div>
+            <div class="col-sm-12">
+              <div class="add-time-site position-static" id="add-time-site">
+                <div class="add-time-site__inner">
+                  <h2 class="d-flex align-items-center gap-8 text-primary-dark">
+                    <span>Site</span>
+                    <span class="icon-ec-location-dot text-primary-light"></span>
+                  </h2>
+                  <div class="d-flex gap-16 flex-column">
+                    <div class="d-flex flex-column gap-8">
+                      <label for="site-address" class="text-primary-dark">
+                        <span class="bodySmallBold">Site Address</span>
+                      </label>
+                      <div class="d-flex flex-column gap-8">
+                        <input
+                          type="text"
+                          id="site-address"
+                          class="form-control body padding-trbl-16"
+                          aria-required="true"
+                          aria-describedby="siteAddress"
+                          placeholder="Enter site address"
+                          required=""
+                        />
+                      </div>
+                    </div>
+                    <div class="time-picker">
+                      <p class="bodySmallBold">Start time</p>
+                      <div class="d-flex gap-8" id="addStartTimeSite"></div>
+                    </div>
+                    <div class="time-picker">
+                      <p class="bodySmallBold">Finish time</p>
+                      <div class="d-flex gap-8" id="addEndTimeSite"></div>
+                      <p class="text-invalid bodyExtraSmall fw-700">Finish time must be after start time.</p>
+                    </div>
+                    <div class="padding-tb-16 form-check form-switch justify-content-between text-primary-dark">
+                      <label class="form-check-label body text-primary-dark" for="escalatorTest">Did you perform an escalator test?</label>
+                      <input
+                        class="form-check-input"
+                        type="checkbox"
+                        role="switch"
+                        id="escalatorTest"
+                        aria-label="Did you perform an escalator test?"
+                      />
+                    </div>
+                  </div>
+                  <div class="d-flex justify-content-between">
+                    <a href="javascript:;" class="ec-secondary-btn" data-action="add-time-cancel">
+                      <span class="bodySmallBold text-primary-dark">Cancel</span>
+                    </a>
+                    <a href="javascript:;" class="es-button bodyBold text-white text-decoration-none d-inline-flex w-159-5"> Add </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="row">
+            <div class="col-sm-12">
+              <h1 class="text-center my-4">Pop Ups - Holiday</h1>
+            </div>
+            <div class="col-sm-12">
+              <div class="add-time-holiday position-static" id="add-time-holiday">
+                <div class="add-time-holiday__inner">
+                  <h2 class="d-flex align-items-center gap-8 text-primary-dark">
+                    <span>Holiday</span>
+                    <span class="icon-ec-holiday text-primary-light"></span>
+                  </h2>
+                  <div class="d-flex gap-48">
+                    <div class="d-flex gap-16 align-itmes-center">
+                      <label class="form-check-label body" for="half-day"> Half Day </label>
+                      <input class="form-check-input mt-0" type="radio" name="holiday" id="half-day" value="half-day" />
+                    </div>
+                    <div class="d-flex gap-16 align-itmes-center">
+                      <label class="form-check-label body" for="full-day"> Full Day </label>
+                      <input class="form-check-input mt-0" type="radio" name="holiday" id="full-day" value="full-day" />
+                    </div>
+                  </div>
+                  <div class="d-flex justify-content-between">
+                    <a href="javascript:;" class="ec-secondary-btn" data-action="add-time-cancel">
+                      <span class="bodySmallBold text-primary-dark">Cancel</span>
+                    </a>
+                    <a href="javascript:;" class="es-button bodyBold text-white text-decoration-none d-inline-flex w-159-5"> Add </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="row">
+            <div class="col-sm-12">
+              <h1 class="text-center my-4">Logged Item</h1>
+            </div>
+            <div class="col-sm-12">
+              <div class="d-flex gap-8 flex-column">
+                <div class="logged-item dark">
+                  <div class="d-flex justify-content-between">
+                    <h2 class="logged-item__heading text-primary-dark">Travel</h2>
+                    <p class="body text-primary-dark">1hr 45mins</p>
+                  </div>
+                  <p class="bodySmall text-primary-light align-self-end">05:45 – 07:30</p>
+                </div>
+                <div class="logged-item light">
+                  <div class="d-flex justify-content-between">
+                    <div class="d-flex gap-8 align-items-center">
+                      <h2 class="logged-item__heading text-primary-dark">Site</h2>
+                      <div class="message ec-dark small">
+                        <p class="d-flex gap-8 align-items-center">
+                          <span class="icon-ec-escalator-test"> </span>
+                          <span class="bodyExtraSmall">Escalator Test</span>
+                        </p>
+                      </div>
+                    </div>
+                    <p class="body text-primary-dark">1hr 45mins</p>
+                  </div>
+                  <div class="d-flex justify-content-between">
+                    <p class="bodySmall text-primary-light d-flex gap-8">
+                      <span class="icon-ec-location-dot"></span>
+                      <span>HMV Oxford Street</span>
+                    </p>
+                    <p class="bodySmall text-primary-light align-self-end">05:45 – 07:30</p>
+                  </div>
+                </div>
+                <div class="logged-item outline">
+                  <div class="d-flex justify-content-between">
+                    <p class="bodySmall text-primary-light d-flex gap-8">
+                      <span class="icon-ec-cup"></span>
+                      <span>Break</span>
+                    </p>
+                    <p class="bodySmall text-primary-light align-self-end">12:00 - 12:30</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="row">
+            <div class="col-sm-12">
+              <h1 class="text-center my-4">Submit Modal</h1>
+            </div>
+            <div class="col-sm-12">
+              <div class="submit-modal">
+                <div class="padding-trbl-24 d-flex align-items-start gap-24 flex-column">
+                  <h2 class="text-primary-dark">Submit timesheet for week commencing</h2>
+                  <p class="text-primary-dark submit-modal__date-wrapper padding-trbl-12 d-flex gap-12 align-items-center rounded-3">
+                    <span class="icon-ec-calendar-v1"></span>
+                    <span class="bodySmall lh-1" id="submit-modal__date">Tuesday, 21 Jan, 2025</span>
+                  </p>
+                  <div>
+                    <p class="text-primary-dark body mb-3">I hereby confirm that:</p>
+                    <p class="text-primary-dark body">
+                      This timesheet is a true record of the hours worked by me.I understand that any falsification of figures will lead to
+                      disciplinary action.
+                    </p>
+                  </div>
+                  <div class="d-flex gap-24 justify-content-between">
+                    <a href="javascript:;" class="ec-secondary-btn" data-action="add-time-cancel">
+                      <span class="bodySmallBold text-primary-dark">Cancel</span>
+                    </a>
+                    <a href="javascript:;" class="es-button bodyBold text-white text-decoration-none d-inline-flex w-159-5"> Submit </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="row">
+            <div class="col-sm-12">
+              <h1 class="text-center my-4">Timesheet Slider</h1>
+            </div>
+            <div class="col-sm-12">
+              <div class="timesheet-slider owl-carousel">
+                <div class="timesheet-slider__item">
+                  <div class="d-flex flex-column justify-content-center align-items-center">
+                    <p class="bodySmallBold">
+                      <span class="icon-ec-travel-car"></span>
+                      <span>Travel</span>
+                    </p>
+                    <span class="bodySmall">1:45</span>
+                  </div>
+                </div>
+                <div class="timesheet-slider__item">
+                  <div class="d-flex flex-column justify-content-center align-items-center">
+                    <p class="bodySmallBold">
+                      <span class="icon-ec-location-dot"></span>
+                      <span>Site</span>
+                    </p>
+                    <span class="bodySmall">1:45</span>
+                  </div>
+                </div>
+                <div class="timesheet-slider__item">
+                  <div class="d-flex flex-column justify-content-center align-items-center">
+                    <p class="bodySmallBold">
+                      <span>Break</span>
+                    </p>
+                    <span class="bodySmall">0:30</span>
+                  </div>
+                </div>
+                <div class="timesheet-slider__item">
+                  <div class="d-flex flex-column justify-content-center align-items-center">
+                    <p class="bodySmallBold">
+                      <span class="icon-ec-location-dot"></span>
+                      <span>Site</span>
+                    </p>
+                    <span class="bodySmall">1:45</span>
+                  </div>
+                </div>
+                <div class="timesheet-slider__item">
+                  <div class="d-flex flex-column justify-content-center align-items-center">
+                    <p class="bodySmallBold">
+                      <span class="icon-ec-travel-car"></span>
+                      <span>Travel</span>
+                    </p>
+                    <span class="bodySmall">1:45</span>
+                  </div>
+                </div>
+                <div class="timesheet-slider__item">
+                  <div class="d-flex flex-column justify-content-center align-items-center">
+                    <p class="bodySmallBold">
+                      <span class="icon-ec-travel-car"></span>
+                      <span>Travel</span>
+                    </p>
+                    <span class="bodySmall">1:45</span>
+                  </div>
+                </div>
+                <div class="timesheet-slider__item">
+                  <div class="d-flex flex-column justify-content-center align-items-center">
+                    <p class="bodySmallBold">
+                      <span>Holiday</span>
+                    </p>
+                    <span class="bodySmall">Half Day</span>
+                  </div>
+                </div>
+                <div class="timesheet-slider__item">
+                  <div class="d-flex flex-column justify-content-center align-items-center">
+                    <p class="bodySmallBold">
+                      <span class="icon-ec-location-dot"></span>
+                      <span>Site</span>
+                    </p>
+                    <span class="bodySmall">1:45</span>
+                  </div>
+                </div>
+                <div class="timesheet-slider__item">
+                  <div class="d-flex flex-column justify-content-center align-items-center">
+                    <p class="bodySmallBold">
+                      <span>Break</span>
+                    </p>
+                    <span class="bodySmall">0:30</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- Submit Modal -->
+          <div class="row">
+            <div class="col-sm-12">
+              <h1 class="text-center my-4">Admin Modal</h1>
+            </div>
+            <div class="col-sm-12">
+              <div class="admin-modal">
+                <div class="d-flex flex-column gap-48">
+                  <h2 class="px-4 text-center">Are you sure you want to discard changes?</h2>
+                  <div class="d-flex gap-24 justify-content-between">
+                    <a href="javascript:;" class="ec-secondary-btn" data-action="">
+                      <span class="bodySmallBold text-primary-dark">No, keep editing</span>
+                    </a>
+                    <a href="javascript:;" class="es-button bodyBold text-white text-decoration-none d-inline-flex w-159-5">
+                      Yes, discard
+                    </a>
+                  </div>
+                </div>
+              </div>
+              <div class="admin-modal">
+                <div class="d-flex flex-column gap-48">
+                  <h2 class="px-4 text-center">Are you sure you want to deactivate this employee?</h2>
+                  <p class="body text-center">Name Name</p>
+                  <div class="d-flex gap-24 justify-content-between">
+                    <a href="javascript:;" class="ec-secondary-btn" data-action="">
+                      <span class="bodySmallBold text-primary-dark">Cancel</span>
+                    </a>
+                    <a href="javascript:;" class="es-button bodyBold text-white text-decoration-none d-inline-flex w-159-5"> Deactivate </a>
+                  </div>
+                </div>
+              </div>
+              <div class="admin-modal">
+                <div class="d-flex flex-column gap-48">
+                  <h2 class="px-4 text-center">Are you sure you want to resend password for</h2>
+                  <p class="body text-center">Name Name</p>
+                  <div class="d-flex gap-24 justify-content-between">
+                    <a href="javascript:;" class="ec-secondary-btn" data-action="">
+                      <span class="bodySmallBold text-primary-dark">Cancel</span>
+                    </a>
+                    <a href="javascript:;" class="es-button bodyBold text-white text-decoration-none d-inline-flex w-159-5"> Send </a>
+                  </div>
+                </div>
+              </div>
+              <!-- admin Modal -->
+            </div>
+          </div>
+          <div class="row">
+            <div class="col-sm-12">
+              <h1 class="text-center my-4">Tooltip</h1>
+            </div>
+            <div class="col-sm-12">
+              <div class="d-flex gap-8">
+                <a href="javascript:;" class="text-decoration-none ec-tooltip bodyExtraSmall fw-700 text-primary-dark">
+                  <span class="icon-ec-call"></span>
+                  <p class="ec-tooltiptext"><span class="icon-ec-call"> </span>On Call</p>
+                </a>
+                <a href="javascript:;" class="text-decoration-none ec-tooltip bodyExtraSmall fw-700 text-primary-dark">
+                  <span class="icon-ec-wa"></span>
+                  <p class="ec-tooltiptext"><span class="icon-ec-wa"> </span>Working Away</p>
+                </a>
+                <a href="javascript:;" class="text-decoration-none ec-tooltip bodyExtraSmall fw-700 text-primary-dark">
+                  <span class="icon-ec-breakfast"></span>
+                  <p class="ec-tooltiptext"><span class="icon-ec-breakfast"> </span>Breakfast</p>
+                </a>
+                <a href="javascript:;" class="text-decoration-none ec-tooltip bodyExtraSmall fw-700 text-primary-dark">
+                  <span class="icon-ec-meal"></span>
+                  <p class="ec-tooltiptext"><span class="icon-ec-meal"> </span>Evening Meal</p>
+                </a>
+                <a href="javascript:;" class="text-decoration-none ec-tooltip bodyExtraSmall fw-700 text-primary-dark">
+                  <span class="icon-ec-view"></span>
+                  <p class="ec-tooltiptext"><span class="icon-ec-view"> </span>View Timesheet</p>
+                </a>
+                <a href="javascript:;" class="text-decoration-none ec-tooltip bodyExtraSmall fw-700 text-primary-dark">
+                  <span class="icon-ec-escalator-test"></span>
+                  <p class="ec-tooltiptext"><span class="icon-ec-escalator-test"> </span>Escalator Test</p>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="popup" id="popup">
+          <div class="container">
+            <div class="row">
+              <div class="col-sm-12">
+                <div class="submit-modal">
+                  <div class="padding-trbl-24 d-flex align-items-start gap-24 flex-column">
+                    <h2 class="text-primary-dark">Submit timesheet for week commencing</h2>
+                    <p class="text-primary-dark submit-modal__date-wrapper padding-trbl-12 d-flex gap-12 align-items-center rounded-3">
+                      <span class="icon-ec-calendar-v1"></span>
+                      <span class="bodySmall lh-1" id="submit-modal__date">Tuesday, 21 Jan, 2025</span>
+                    </p>
+                    <div>
+                      <p class="text-primary-dark body mb-3">I hereby confirm that:</p>
+                      <p class="text-primary-dark body">
+                        This timesheet is a true record of the hours worked by me.I understand that any falsification of figures will lead
+                        to disciplinary action.
+                      </p>
+                    </div>
+                    <div class="d-flex gap-24 justify-content-between">
+                      <a href="javascript:;" class="ec-secondary-btn" data-action="add-time-cancel">
+                        <span class="bodySmallBold text-primary-dark">Cancel</span>
+                      </a>
+                      <a href="javascript:;" class="es-button bodyBold text-white text-decoration-none d-inline-flex w-159-5"> Submit </a>
+                    </div>
+                  </div>
+                </div>
+                <!-- <div class="reminder__wrapper" data-popup="inner">
+                  <section class="reminder" aria-labelledby="reminder-heading">
+                    <h2 id="reminder-heading">Set a reminder for your kitchen</h2>
+                    <p>
+                      <span class="bodyText-extra-small txt-dashboard-black">Due </span>
+                      <span class="bodyExtraSmall txt-dashboard-black">29 November</span>
+                    </p>
+                    <p class="bodyText txt-dashboard-black" aria-describedby="reminder-email">
+                      Reminder sent to: <span id="reminder-email">name@email.co.uk</span>
+                    </p>
+                  </section>
+                  <aside class="notification" aria-labelledby="notification-heading">
+                    <h2 id="notification-heading" class="visually-hidden">Notification Settings</h2>
+                    <div class="d-flex gap-24 flex-column">
+                      <p class="bodyText-bold text-center">Please select when you would like to be notified:</p>
+                      <fieldset class="d-inline-block mx-auto">
+                        <legend class="visually-hidden">Notification Options</legend>
+                        <div class="d-flex gap-16 flex-column">
+                          <div class="input-group custom-checkbox">
+                            <div class="d-flex gap-8 align-items-center">
+                              <input
+                                class="form-check-input"
+                                type="checkbox"
+                                id="2-week-before"
+                                value="2-week-before"
+                                aria-labelledby="2-week-before-label"
+                              />
+                              <label class="form-label bodyText-small" id="2-week-before-label" for="2-week-before">2 weeks before</label>
+                            </div>
+                          </div>
+                          <div class="input-group custom-checkbox">
+                            <div class="d-flex gap-8 align-items-center">
+                              <input
+                                class="form-check-input"
+                                type="checkbox"
+                                id="1-week-before"
+                                value="1-week-before"
+                                aria-labelledby="1-week-before-label"
+                              />
+                              <label class="form-label bodyText-small" id="1-week-before-label" for="1-week-before">1 week before</label>
+                            </div>
+                          </div>
+                          <div class="input-group custom-checkbox">
+                            <div class="d-flex gap-8 align-items-center">
+                              <input
+                                class="form-check-input"
+                                type="checkbox"
+                                id="1-day-before"
+                                value="1-day-before"
+                                aria-labelledby="1-day-before-label"
+                              />
+                              <label class="form-label bodyText-small" id="1-day-before-label" for="1-day-before">1 day before</label>
+                            </div>
+                          </div>
+                        </div>
+                      </fieldset>
+                    </div>
+                    <div class="d-flex gap-16 justify-content-center">
+                      <a href="javascript:;" class="secondary-button" role="button" aria-label="Cancel" data-action="close-set-reminder">
+                        <span class="icon-spec-close" aria-hidden="true"></span>
+                        <span class="buttonText">Cancel</span>
+                      </a>
+                      <a href="javascript:;" class="primary-button" role="button" aria-label="Confirm">
+                        <span class="icon-spec-tick" aria-hidden="true"></span>
+                        <span class="buttonText">Confirm</span>
+                      </a>
+                    </div>
+                  </aside>
+                </div> -->
+              </div>
+            </div>
+          </div>
+        </div>
+      </main>
+      <!-- main -->
+    </div>
+    <!-- wrapper -->
+    <script src="../dist/vendors/jQuery/jquery.min.js"></script>
+    <script src="../dist/vendors/bootstrap-5.3.3/js/bootstrap.bundle.min.js"></script>
+    <script src="../dist/vendors/jquerySimpleTimepicker/jquery.simpletimepicker.js"></script>
+    <script src="../dist/vendors/owlcarousel/dist/owl.carousel.min.js"></script>
+    <script src="../dist/js/scripts.min.js"></script>
+    <script>
+      $(document).ready(function () {
+        // Common initialization function for time pickers
+        function initializeTimePicker(startSelector, endSelector, startOutput, endOutput) {
+          $(startSelector).simpleTimePicker({
+            css: "body timepicker-dropdown",
+            output: startOutput,
+            interval: 15,
+            onSelect: function (el, time) {
+              $(endSelector).simpleTimePicker("setMin", time);
+            },
+          });
+
+          $(endSelector).simpleTimePicker({
+            css: "body timepicker-dropdown",
+            output: endOutput,
+            interval: 15,
+            onSelect: function (el, time) {
+              $(startSelector).simpleTimePicker("setMax", time);
+            },
+          });
+        }
+
+        // Initialize time pickers for travel
+        initializeTimePicker("#addStartTimeTravel", "#addEndTimeTravel", "#addStartTimeTravel_hide", "#addEndTimeTravel_hide");
+
+        // Initialize time pickers for break
+        initializeTimePicker("#addStartTimeBreak", "#addEndTimeBreak", "#addStartTimeBreak_hide", "#addEndTimeBreak_hide");
+
+        // Initialize time pickers for break
+        initializeTimePicker("#addStartTimeSite", "#addEndTimeSite", "#addStartTimeSite_hide", "#addEndTimeSite_hide");
+      });
+    </script>
+  </body>
+</html>

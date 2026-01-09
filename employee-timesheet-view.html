@@ -1,0 +1,967 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+    <title>Escalator</title>
+    <!-- <link rel="icon" type="image/x-icon" href="../dist/images/favicon.png" /> -->
+    <link type="text/css" href="../dist/vendors/owlcarousel/dist/assets/owl.carousel.min.css" rel="stylesheet" />
+    <link type="text/css" href="../dist/vendors/owlcarousel/dist/assets/owl.theme.default.css" rel="stylesheet" />
+    <link type="text/css" href="../dist/css/styles.min.css" rel="stylesheet" />
+  </head>
+
+  <body>
+    <div class="wrapper">
+      <main>
+        <div class="admin-container d-flex">
+          <div class="sidebar">
+            <div class="d-flex flex-column gap-32">
+              <a href="javascript:;" class="sidebar__logo" aria-label="Logo">
+                <img src="./images/Artwork-white.svg" alt="Logo" />
+              </a>
+              <nav class="sidebar__nav" aria-label="Sidebar Navigation">
+                <a href="employee-list.html" class="bodyBold sidebar__nav-item text-white" aria-current="page" aria-label="People">
+                 <span class="icon-ec-people" aria-hidden="true"></span>
+                 <span>People</span>                  
+                </a>
+                <a href="employee-timesheet.html" class="bodyBold sidebar__nav-item text-white active" aria-label="Timesheets">
+                 <span class="icon-ec-timeshieet" aria-hidden="true"></span>
+                 <span>Timesheets</span>                 
+                </a>
+                <a href="employee-payroll.html" class="bodyBold sidebar__nav-item text-white" aria-label="Payroll">
+                 <span class="icon-ec-payroll" aria-hidden="true"></span>
+                 <span>Payroll</span> 
+                </a>
+                <a href="settings.html" class="bodyBold sidebar__nav-item text-white" aria-label="Settings">
+                 <span class="icon-ec-settings" aria-hidden="true"></span>
+                 <span>Settings</span>
+                </a>
+              </nav>
+            </div>
+            <div class="d-flex flex-column gap-32">
+                <div class="padding-lr-28 d-flex flex-column gap-8">
+                  <p class="bodyBold text-white">Kate Jarrett</p>
+                  <p class="bodyExtraSmall text-white">kate@theescalatorcompany.com</p>
+                </div>
+                <div class="sidebar__logout">
+                  <a href="javascript:;" class="sidebar__logout-link bodyBold text-white">
+                      <span class="icon-ec-logout"></span>
+                      <span>Logout</span> </a>
+                  </a>
+                </div>
+            </div>
+          </div>
+          <div class="main-content">
+            <header class="header">
+              <h1>{Employee Name} Timesheet</h1>
+            </header>
+            <div class="search-form">
+              <div class="d-flex flex-column gap-16 w-100">
+                <h2 class="text-primary-dark">Week Commencing</h2>
+                <div class="d-flex gap-8 align-items-center">
+                    <p class="search-form__calendar padding-trbl-12 d-flex gap-8 align-items-center bg-ec-background">
+                        <span class="icon-ec-calendar"></span>
+                        <span class="bodySmall text-primary-dark" id="calendar__date">Friday, 24 Jan, 2025</span>
+                    </p>
+                    <a href="javascript:;" class="d-flex gap-8 text-decoration-none align-items-center "> 
+                        <div class="es-button bodyBold text-white text-decoration-none d-inline-flex">                        
+                          <span class="icon-ec-left-arrow"></span> 
+                        </div>
+                    </a>
+                    <a href="javascript:;" class="d-flex gap-8 text-decoration-none align-items-center"> 
+                        <div class="es-button bodyBold text-white text-decoration-none d-inline-flex">                        
+                          <span class="icon-ec-right-arrow"></span> 
+                        </div>
+                    </a>
+                    <div class="ms-auto message ec-success">
+                      <p class="d-flex gap-8 align-items-center my-2">
+                        <span class="icon-ec-tick"> </span>
+                        <span class="bodySmallBold">Site time successfully added</span>
+                      </p>
+                    </div>
+                </div>
+              </div>
+            </div>
+            <table class="ec-table-timesheet-view table">                
+                <tbody>
+                    <tr>
+                        <td class="bodySmall fw-700 bg-ec-background">Monday</td>
+                        <td>
+                            <div class="timesheet-slider owl-carousel">
+                            <div class="timesheet-slider__item">
+                              <div class="d-flex flex-column justify-content-center gap-2 align-items-center">
+                                <p class="bodySmallBold">
+                                  <span class="icon-ec-travel-car"></span>
+                                  <span>Travel</span>
+                                </p>
+                                <span class="bodySmall">1:45</span>
+                              </div>
+                            </div>
+                            <div class="timesheet-slider__item">
+                              <div class="d-flex flex-column justify-content-center gap-2 align-items-center">
+                                <p class="bodySmallBold">
+                                  <span class="icon-ec-location-dot"></span>
+                                  <span>Site</span>
+                                </p>
+                                <span class="bodySmall">1:45</span>
+                              </div>
+                            </div>
+                            <div class="timesheet-slider__item">
+                              <div class="d-flex flex-column justify-content-center gap-2 align-items-center">
+                                <p class="bodySmallBold">
+                                  <span>Break</span>
+                                </p>
+                                <span class="bodySmall">0:30</span>
+                              </div>
+                            </div>
+                            <div class="timesheet-slider__item">
+                              <div class="d-flex flex-column justify-content-center gap-2 align-items-center">
+                                <p class="bodySmallBold">
+                                  <span class="icon-ec-location-dot"></span>
+                                  <span>Site</span>
+                                </p>
+                                <span class="bodySmall">1:45</span>
+                              </div>
+                            </div>
+                            <div class="timesheet-slider__item">
+                              <div class="d-flex flex-column justify-content-center gap-2 align-items-center">
+                                <p class="bodySmallBold">
+                                  <span class="icon-ec-travel-car"></span>
+                                  <span>Travel</span>
+                                </p>
+                                <span class="bodySmall">1:45</span>
+                              </div>
+                            </div>
+                            <div class="timesheet-slider__item">
+                              <div class="d-flex flex-column justify-content-center gap-2 align-items-center">
+                                <p class="bodySmallBold">
+                                  <span class="icon-ec-travel-car"></span>
+                                  <span>Travel</span>
+                                </p>
+                                <span class="bodySmall">1:45</span>
+                              </div>
+                            </div>
+                            <div class="timesheet-slider__item">
+                              <div class="d-flex flex-column justify-content-center gap-2 align-items-center">
+                                <p class="bodySmallBold">
+                                  <span>Holiday</span>
+                                </p>
+                                <span class="bodySmall">Half Day</span>
+                              </div>
+                            </div>
+                            <div class="timesheet-slider__item">
+                              <div class="d-flex flex-column justify-content-center gap-2 align-items-center">
+                                <p class="bodySmallBold">
+                                  <span class="icon-ec-location-dot"></span>
+                                  <span>Site</span>
+                                </p>
+                                <span class="bodySmall">1:45</span>
+                              </div>
+                            </div>
+                            <div class="timesheet-slider__item">
+                              <div class="d-flex flex-column justify-content-center gap-2 align-items-center">
+                                <p class="bodySmallBold">
+                                  <span>Break</span>
+                                </p>
+                                <span class="bodySmall">0:30</span>
+                              </div>
+                            </div>
+                            </div>
+                        </td>
+                        <td>
+                            <div class="d-flex flex-column align-items-center gap-8">
+                                <div class="d-flex">
+                                    <a href="javascript:;" class="text-decoration-none ec-tooltip bodyExtraSmall fw-700 text-primary-dark">
+                                        <span class="icon-ec-call"></span>
+                                        <p class="ec-tooltiptext"><span class="icon-ec-call"> </span>On Call</p>
+                                      </a>
+                                      <a href="javascript:;" class="text-decoration-none ec-tooltip bodyExtraSmall fw-700 text-primary-dark">
+                                        <span class="icon-ec-wa"></span>
+                                        <p class="ec-tooltiptext"><span class="icon-ec-wa"> </span>Working Away</p>
+                                      </a>
+                                      <a href="javascript:;" class="text-decoration-none ec-tooltip bodyExtraSmall fw-700 text-primary-dark">
+                                        <span class="icon-ec-breakfast"></span>
+                                        <p class="ec-tooltiptext"><span class="icon-ec-breakfast"> </span>Breakfast</p>
+                                      </a>
+                                      <a href="javascript:;" class="text-decoration-none ec-tooltip bodyExtraSmall fw-700 text-primary-dark">
+                                        <span class="icon-ec-meal"></span>
+                                        <p class="ec-tooltiptext"><span class="icon-ec-meal"> </span>Evening Meal</p>
+                                      </a>
+                                </div>
+                                <p class="bodySmall text-ec-light"> £120.00 </p>
+                            </div>
+                        </td>
+                        <td>
+                            <div class="d-flex">
+                                <a href="javascript:;" class="text-ec-light text-decoration-none m-auto" data-action="open-admin-modal">
+                                    <span class="icon-ec-edit" data-action="editTimeSheet"></span>
+                                </a>
+                            </div>
+                        </td>
+                    </tr>
+                    <tr>
+                      <td class="bodySmall fw-700 bg-ec-background">Tuesday</td>
+                      <td>
+                        <div class="timesheet-slider owl-carousel half-holiday">
+                          <div class="timesheet-slider__item">
+                            <div class="d-flex flex-column justify-content-center gap-2 align-items-center">
+                              <p class="bodySmallBold">
+                                <span class="icon-ec-travel-car"></span>
+                                <span>Travel</span>
+                              </p>
+                              <span class="bodySmall">1:45</span>
+                            </div>
+                          </div>
+                          <div class="timesheet-slider__item">
+                            <div class="d-flex flex-column justify-content-center gap-2 align-items-center">
+                              <p class="bodySmallBold">
+                                <span class="icon-ec-location-dot"></span>
+                                <span>Site</span>
+                              </p>
+                              <span class="bodySmall">1:45</span>
+                            </div>
+                          </div>
+                          <div class="timesheet-slider__item">
+                            <div class="d-flex flex-column justify-content-center gap-2 align-items-center">
+                              <p class="bodySmallBold">
+                                <span class="icon-ec-location-dot"></span>
+                                <span>Site</span>
+                              </p>
+                              <span class="bodySmall">1:45</span>
+                            </div>
+                          </div>
+                          <div class="timesheet-slider__item">
+                            <div class="d-flex flex-column justify-content-center gap-2 align-items-center">
+                              <p class="bodySmallBold">
+                                <span class="icon-ec-travel-car"></span>
+                                <span>Travel</span>
+                              </p>
+                              <span class="bodySmall">1:45</span>
+                            </div>
+                          </div>
+                          <div class="timesheet-slider__item">
+                            <div class="d-flex flex-column justify-content-center gap-2 align-items-center">
+                              <p class="bodySmallBold">
+                                <span class="icon-ec-travel-car"></span>
+                                <span>Travel</span>
+                              </p>
+                              <span class="bodySmall">1:45</span>
+                            </div>
+                          </div>
+                          <div class="timesheet-slider__item half-day">
+                            <div class="d-flex flex-column justify-content-center gap-2 align-items-center">
+                              <p class="bodySmallBold">
+                                <span>Holiday</span>
+                              </p>
+                              <span class="bodySmall">Half Day</span>
+                            </div>
+                          </div>
+                          <div class="timesheet-slider__item">
+                            <div class="d-flex flex-column justify-content-center gap-2 align-items-center">
+                              <p class="bodySmallBold">
+                                <span class="icon-ec-location-dot"></span>
+                                <span>Site</span>
+                              </p>
+                              <span class="bodySmall">1:45</span>
+                            </div>
+                          </div>
+                        </div>
+                      </td>
+                      <td>
+                          <div class="d-flex flex-column align-items-center gap-8">
+                              <div class="d-flex">
+                                  <a href="javascript:;" class="text-decoration-none ec-tooltip bodyExtraSmall fw-700 text-primary-dark">
+                                      <span class="icon-ec-call"></span>
+                                      <p class="ec-tooltiptext"><span class="icon-ec-call"> </span>On Call</p>
+                                    </a>
+                                    <a href="javascript:;" class="text-decoration-none ec-tooltip bodyExtraSmall fw-700 text-primary-dark">
+                                      <span class="icon-ec-wa"></span>
+                                      <p class="ec-tooltiptext"><span class="icon-ec-wa"> </span>Working Away</p>
+                                    </a>
+                                    <a href="javascript:;" class="text-decoration-none ec-tooltip bodyExtraSmall fw-700 text-primary-dark">
+                                      <span class="icon-ec-meal"></span>
+                                      <p class="ec-tooltiptext"><span class="icon-ec-meal"> </span>Evening Meal</p>
+                                    </a>
+                                    <a href="javascript:;" class="text-decoration-none ec-tooltip bodyExtraSmall fw-700 text-primary-dark">
+                                      <span class="icon-ec-escalator-test"></span>
+                                      <p class="ec-tooltiptext"><span class="icon-ec-escalator-test"> </span>Escalator Test</p>
+                                    </a>
+                              </div>
+                              <p class="bodySmall text-ec-light"> £120.00 </p>
+                          </div>
+                      </td>
+                      <td>
+                          <div class="d-flex">
+                              <a href="javascript:;" class="text-ec-light text-decoration-none m-auto" data-action="open-admin-modal">
+                                  <span class="icon-ec-edit" data-action="editTimeSheet"></span>
+                              </a>
+                          </div>
+                      </td>
+                    </tr>
+                    <tr>
+                    <td class="bodySmall fw-700 bg-ec-background">Wednesday</td>
+                    <td>
+                      <div class="timesheet-slider owl-carousel half-holiday">
+                        <div class="timesheet-slider__item">
+                          <div class="d-flex flex-column justify-content-center gap-2 align-items-center">
+                            <p class="bodySmallBold">
+                              <span class="icon-ec-travel-car"></span>
+                              <span>Travel</span>
+                            </p>
+                            <span class="bodySmall">1:45</span>
+                          </div>
+                        </div>
+                        <div class="timesheet-slider__item">
+                          <div class="d-flex flex-column justify-content-center gap-2 align-items-center">
+                            <p class="bodySmallBold">
+                              <span>Break</span>
+                            </p>
+                            <span class="bodySmall">0:30</span>
+                          </div>
+                        </div>
+                        <div class="timesheet-slider__item">
+                          <div class="d-flex flex-column justify-content-center gap-2 align-items-center">
+                            <p class="bodySmallBold">
+                              <span class="icon-ec-location-dot"></span>
+                              <span>Site</span>
+                            </p>
+                            <span class="bodySmall">1:45</span>
+                          </div>
+                        </div>
+                        <div class="timesheet-slider__item">
+                          <div class="d-flex flex-column justify-content-center gap-2 align-items-center">
+                            <p class="bodySmallBold">
+                              <span>Unpaid Leave</span>
+                            </p>
+                            <span class="bodySmall">4:00</span>
+                          </div>
+                        </div>
+                      </div>
+                    </td>
+                    <td>
+                        <div class="d-flex flex-column align-items-center gap-8">
+                            <div class="d-flex">
+                                <a href="javascript:;" class="text-decoration-none ec-tooltip bodyExtraSmall fw-700 text-primary-dark">
+                                    <span class="icon-ec-call"></span>
+                                    <p class="ec-tooltiptext"><span class="icon-ec-call"> </span>On Call</p>
+                                  </a>
+                                  <a href="javascript:;" class="text-decoration-none ec-tooltip bodyExtraSmall fw-700 text-primary-dark">
+                                    <span class="icon-ec-wa"></span>
+                                    <p class="ec-tooltiptext"><span class="icon-ec-wa"> </span>Working Away</p>
+                                  </a>
+                                  <a href="javascript:;" class="text-decoration-none ec-tooltip bodyExtraSmall fw-700 text-primary-dark">
+                                    <span class="icon-ec-meal"></span>
+                                    <p class="ec-tooltiptext"><span class="icon-ec-meal"> </span>Evening Meal</p>
+                                  </a>
+                            </div>
+                            <p class="bodySmall text-ec-light"> £120.00 </p>
+                        </div>
+                    </td>
+                    <td>
+                        <div class="d-flex">
+                            <a href="javascript:;" class="text-ec-light text-decoration-none m-auto" data-action="open-admin-modal">
+                                <span class="icon-ec-edit" data-action="editTimeSheet"></span>
+                            </a>
+                        </div>
+                    </td>
+                    </tr>
+                    <tr>
+                      <td class="bodySmall fw-700 bg-ec-background">Thursday</td>
+                      <td>
+                        <div class="timesheet-slider owl-carousel">
+                          <div class="timesheet-slider__item">
+                            <div class="d-flex flex-column justify-content-center gap-2 align-items-center">
+                              <p class="bodySmallBold">
+                                <span class="icon-ec-travel-car"></span>
+                                <span>Travel</span>
+                              </p>
+                              <span class="bodySmall">1:45</span>
+                            </div>
+                          </div>
+                          <div class="timesheet-slider__item">
+                            <div class="d-flex flex-column justify-content-center gap-2 align-items-center">
+                              <p class="bodySmallBold">
+                                <span class="icon-ec-location-dot"></span>
+                                <span>Site</span>
+                              </p>
+                              <span class="bodySmall">1:45</span>
+                            </div>
+                          </div>
+                          <div class="timesheet-slider__item">
+                            <div class="d-flex flex-column justify-content-center gap-2 align-items-center">
+                              <p class="bodySmallBold">
+                                <span>Break</span>
+                              </p>
+                              <span class="bodySmall">0:30</span>
+                            </div>
+                          </div>
+                          <div class="timesheet-slider__item">
+                            <div class="d-flex flex-column justify-content-center gap-2 align-items-center">
+                              <p class="bodySmallBold">
+                                <span class="icon-ec-location-dot"></span>
+                                <span>Site</span>
+                              </p>
+                              <span class="bodySmall">1:45</span>
+                            </div>
+                          </div>
+                          <div class="timesheet-slider__item">
+                            <div class="d-flex flex-column justify-content-center gap-2 align-items-center">
+                              <p class="bodySmallBold">
+                                <span class="icon-ec-travel-car"></span>
+                                <span>Travel</span>
+                              </p>
+                              <span class="bodySmall">1:45</span>
+                            </div>
+                          </div>
+                          <div class="timesheet-slider__item">
+                            <div class="d-flex flex-column justify-content-center gap-2 align-items-center">
+                              <p class="bodySmallBold">
+                                <span class="icon-ec-travel-car"></span>
+                                <span>Travel</span>
+                              </p>
+                              <span class="bodySmall">1:45</span>
+                            </div>
+                          </div>
+                          <div class="timesheet-slider__item">
+                            <div class="d-flex flex-column justify-content-center gap-2 align-items-center">
+                              <p class="bodySmallBold">
+                                <span>Holiday</span>
+                              </p>
+                              <span class="bodySmall">Half Day</span>
+                            </div>
+                          </div>
+                          <div class="timesheet-slider__item">
+                            <div class="d-flex flex-column justify-content-center gap-2 align-items-center">
+                              <p class="bodySmallBold">
+                                <span class="icon-ec-location-dot"></span>
+                                <span>Site</span>
+                              </p>
+                              <span class="bodySmall">1:45</span>
+                            </div>
+                          </div>
+                          <div class="timesheet-slider__item">
+                            <div class="d-flex flex-column justify-content-center gap-2 align-items-center">
+                              <p class="bodySmallBold">
+                                <span>Break</span>
+                              </p>
+                              <span class="bodySmall">0:30</span>
+                            </div>
+                          </div>
+                        </div>
+                      </td>
+                      <td>
+                          <div class="d-flex flex-column align-items-center gap-8">
+                              <div class="d-flex">
+                                  <a href="javascript:;" class="text-decoration-none ec-tooltip bodyExtraSmall fw-700 text-primary-dark">
+                                      <span class="icon-ec-call"></span>
+                                      <p class="ec-tooltiptext"><span class="icon-ec-call"> </span>On Call</p>
+                                    </a>
+                                    <a href="javascript:;" class="text-decoration-none ec-tooltip bodyExtraSmall fw-700 text-primary-dark">
+                                      <span class="icon-ec-wa"></span>
+                                      <p class="ec-tooltiptext"><span class="icon-ec-wa"> </span>Working Away</p>
+                                    </a>
+                                    <a href="javascript:;" class="text-decoration-none ec-tooltip bodyExtraSmall fw-700 text-primary-dark">
+                                      <span class="icon-ec-breakfast"></span>
+                                      <p class="ec-tooltiptext"><span class="icon-ec-breakfast"> </span>Breakfast</p>
+                                    </a>
+                                    <a href="javascript:;" class="text-decoration-none ec-tooltip bodyExtraSmall fw-700 text-primary-dark">
+                                      <span class="icon-ec-meal"></span>
+                                      <p class="ec-tooltiptext"><span class="icon-ec-meal"> </span>Evening Meal</p>
+                                    </a>
+                              </div>
+                              <p class="bodySmall text-ec-light"> £120.00 </p>
+                          </div>
+                      </td>
+                      <td>
+                          <div class="d-flex">
+                              <a href="javascript:;" class="text-ec-light text-decoration-none m-auto" data-action="open-admin-modal">
+                                  <span class="icon-ec-edit" data-action="editTimeSheet"></span>
+                              </a>
+                          </div>
+                      </td>
+                    </tr>
+                    <tr>
+                      <td class="bodySmall fw-700 bg-ec-background">Friday</td>
+                      <td>
+                        <div class="timesheet-slider owl-carousel">
+                          <div class="timesheet-slider__item">
+                            <div class="d-flex flex-column justify-content-center gap-2 align-items-center">
+                              <p class="bodySmallBold">
+                                <span class="icon-ec-travel-car"></span>
+                                <span>Travel</span>
+                              </p>
+                              <span class="bodySmall">1:45</span>
+                            </div>
+                          </div>
+                          <div class="timesheet-slider__item">
+                            <div class="d-flex flex-column justify-content-center gap-2 align-items-center">
+                              <p class="bodySmallBold">
+                                <span class="icon-ec-location-dot"></span>
+                                <span>Site</span>
+                              </p>
+                              <span class="bodySmall">1:45</span>
+                            </div>
+                          </div>
+                          <div class="timesheet-slider__item">
+                            <div class="d-flex flex-column justify-content-center gap-2 align-items-center">
+                              <p class="bodySmallBold">
+                                <span>Break</span>
+                              </p>
+                              <span class="bodySmall">0:30</span>
+                            </div>
+                          </div>
+                          <div class="timesheet-slider__item">
+                            <div class="d-flex flex-column justify-content-center gap-2 align-items-center">
+                              <p class="bodySmallBold">
+                                <span class="icon-ec-location-dot"></span>
+                                <span>Site</span>
+                              </p>
+                              <span class="bodySmall">1:45</span>
+                            </div>
+                          </div>
+                          <div class="timesheet-slider__item">
+                            <div class="d-flex flex-column justify-content-center gap-2 align-items-center">
+                              <p class="bodySmallBold">
+                                <span class="icon-ec-travel-car"></span>
+                                <span>Travel</span>
+                              </p>
+                              <span class="bodySmall">1:45</span>
+                            </div>
+                          </div>
+                          <div class="timesheet-slider__item">
+                            <div class="d-flex flex-column justify-content-center gap-2 align-items-center">
+                              <p class="bodySmallBold">
+                                <span class="icon-ec-travel-car"></span>
+                                <span>Travel</span>
+                              </p>
+                              <span class="bodySmall">1:45</span>
+                            </div>
+                          </div>
+                          <div class="timesheet-slider__item">
+                            <div class="d-flex flex-column justify-content-center gap-2 align-items-center">
+                              <p class="bodySmallBold">
+                                <span>Holiday</span>
+                              </p>
+                              <span class="bodySmall">Half Day</span>
+                            </div>
+                          </div>
+                          <div class="timesheet-slider__item">
+                            <div class="d-flex flex-column justify-content-center gap-2 align-items-center">
+                              <p class="bodySmallBold">
+                                <span class="icon-ec-location-dot"></span>
+                                <span>Site</span>
+                              </p>
+                              <span class="bodySmall">1:45</span>
+                            </div>
+                          </div>
+                          <div class="timesheet-slider__item">
+                            <div class="d-flex flex-column justify-content-center gap-2 align-items-center">
+                              <p class="bodySmallBold">
+                                <span>Break</span>
+                              </p>
+                              <span class="bodySmall">0:30</span>
+                            </div>
+                          </div>
+                        </div>
+                      </td>
+                      <td>
+                          <div class="d-flex flex-column align-items-center gap-8">
+                              <div class="d-flex">
+                                  <a href="javascript:;" class="text-decoration-none ec-tooltip bodyExtraSmall fw-700 text-primary-dark">
+                                      <span class="icon-ec-call"></span>
+                                      <p class="ec-tooltiptext"><span class="icon-ec-call"> </span>On Call</p>
+                                    </a>
+                                    <a href="javascript:;" class="text-decoration-none ec-tooltip bodyExtraSmall fw-700 text-primary-dark">
+                                      <span class="icon-ec-wa"></span>
+                                      <p class="ec-tooltiptext"><span class="icon-ec-wa"> </span>Working Away</p>
+                                    </a>
+                                    <a href="javascript:;" class="text-decoration-none ec-tooltip bodyExtraSmall fw-700 text-primary-dark">
+                                      <span class="icon-ec-breakfast"></span>
+                                      <p class="ec-tooltiptext"><span class="icon-ec-breakfast"> </span>Breakfast</p>
+                                    </a>
+                                    <a href="javascript:;" class="text-decoration-none ec-tooltip bodyExtraSmall fw-700 text-primary-dark">
+                                      <span class="icon-ec-meal"></span>
+                                      <p class="ec-tooltiptext"><span class="icon-ec-meal"> </span>Evening Meal</p>
+                                    </a>
+                              </div>
+                              <p class="bodySmall text-ec-light"> £120.00 </p>
+                          </div>
+                      </td>
+                      <td>
+                          <div class="d-flex">
+                              <a href="javascript:;" class="text-ec-light text-decoration-none m-auto" data-action="open-admin-modal">
+                                  <span class="icon-ec-edit" data-action="editTimeSheet"></span>
+                              </a>
+                          </div>
+                      </td>
+                    </tr>
+                    <tr>
+                      <td class="bodySmall fw-700 bg-ec-background">Saturday</td>
+                      <td>
+                        <div class="timesheet-slider owl-carousel">
+                          <div class="timesheet-slider__item">
+                            <div class="d-flex flex-column justify-content-center gap-2 align-items-center">
+                              <p class="bodySmallBold">
+                                <span class="icon-ec-travel-car"></span>
+                                <span>Travel</span>
+                              </p>
+                              <span class="bodySmall">1:45</span>
+                            </div>
+                          </div>
+                          <div class="timesheet-slider__item">
+                            <div class="d-flex flex-column justify-content-center gap-2 align-items-center">
+                              <p class="bodySmallBold">
+                                <span class="icon-ec-location-dot"></span>
+                                <span>Site</span>
+                              </p>
+                              <span class="bodySmall">1:45</span>
+                            </div>
+                          </div>
+                          <div class="timesheet-slider__item">
+                            <div class="d-flex flex-column justify-content-center gap-2 align-items-center">
+                              <p class="bodySmallBold">
+                                <span>Break</span>
+                              </p>
+                              <span class="bodySmall">0:30</span>
+                            </div>
+                          </div>
+                          <div class="timesheet-slider__item">
+                            <div class="d-flex flex-column justify-content-center gap-2 align-items-center">
+                              <p class="bodySmallBold">
+                                <span class="icon-ec-location-dot"></span>
+                                <span>Site</span>
+                              </p>
+                              <span class="bodySmall">1:45</span>
+                            </div>
+                          </div>
+                          <div class="timesheet-slider__item">
+                            <div class="d-flex flex-column justify-content-center gap-2 align-items-center">
+                              <p class="bodySmallBold">
+                                <span class="icon-ec-travel-car"></span>
+                                <span>Travel</span>
+                              </p>
+                              <span class="bodySmall">1:45</span>
+                            </div>
+                          </div>
+                          <div class="timesheet-slider__item">
+                            <div class="d-flex flex-column justify-content-center gap-2 align-items-center">
+                              <p class="bodySmallBold">
+                                <span class="icon-ec-travel-car"></span>
+                                <span>Travel</span>
+                              </p>
+                              <span class="bodySmall">1:45</span>
+                            </div>
+                          </div>
+                          <div class="timesheet-slider__item">
+                            <div class="d-flex flex-column justify-content-center gap-2 align-items-center">
+                              <p class="bodySmallBold">
+                                <span>Holiday</span>
+                              </p>
+                              <span class="bodySmall">Half Day</span>
+                            </div>
+                          </div>
+                          <div class="timesheet-slider__item">
+                            <div class="d-flex flex-column justify-content-center gap-2 align-items-center">
+                              <p class="bodySmallBold">
+                                <span class="icon-ec-location-dot"></span>
+                                <span>Site</span>
+                              </p>
+                              <span class="bodySmall">1:45</span>
+                            </div>
+                          </div>
+                          <div class="timesheet-slider__item">
+                            <div class="d-flex flex-column justify-content-center gap-2 align-items-center">
+                              <p class="bodySmallBold">
+                                <span>Break</span>
+                              </p>
+                              <span class="bodySmall">0:30</span>
+                            </div>
+                          </div>
+                        </div>
+                      </td>
+                      <td>
+                          <div class="d-flex flex-column align-items-center gap-8">
+                              <div class="d-flex">
+                                  <a href="javascript:;" class="text-decoration-none ec-tooltip bodyExtraSmall fw-700 text-primary-dark">
+                                      <span class="icon-ec-call"></span>
+                                      <p class="ec-tooltiptext"><span class="icon-ec-call"> </span>On Call</p>
+                                    </a>
+                                    <a href="javascript:;" class="text-decoration-none ec-tooltip bodyExtraSmall fw-700 text-primary-dark">
+                                      <span class="icon-ec-wa"></span>
+                                      <p class="ec-tooltiptext"><span class="icon-ec-wa"> </span>Working Away</p>
+                                    </a>
+                                    <a href="javascript:;" class="text-decoration-none ec-tooltip bodyExtraSmall fw-700 text-primary-dark">
+                                      <span class="icon-ec-breakfast"></span>
+                                      <p class="ec-tooltiptext"><span class="icon-ec-breakfast"> </span>Breakfast</p>
+                                    </a>
+                                    <a href="javascript:;" class="text-decoration-none ec-tooltip bodyExtraSmall fw-700 text-primary-dark">
+                                      <span class="icon-ec-meal"></span>
+                                      <p class="ec-tooltiptext"><span class="icon-ec-meal"> </span>Evening Meal</p>
+                                    </a>
+                              </div>
+                              <p class="bodySmall text-ec-light"> £120.00 </p>
+                          </div>
+                      </td>
+                      <td>
+                          <div class="d-flex">
+                              <a href="javascript:;" class="text-ec-light text-decoration-none m-auto" data-action="open-admin-modal">
+                                  <span class="icon-ec-edit" data-action="editTimeSheet"></span>
+                              </a>
+                          </div>
+                      </td>
+                    </tr>
+                    <tr>
+                      <td class="bodySmall fw-700 bg-ec-background">Sunday</td>
+                      <td>
+                        <div class="timesheet-slider owl-carousel full-holiday">
+                          <div class="timesheet-slider__item">
+                            <div class="d-flex flex-column justify-content-center align-items-center bg-ec-background mx-4">
+                              <p class="bodySmallBold">
+                                <span>Holiday</span>
+                              </p>
+                              <span class="bodySmall">Full Day</span>
+                            </div>
+                          </div>
+                        </div>
+                      </td>
+                      <td>
+                        <div class="d-flex flex-column align-items-center">
+                          <span class="bodySmall text-ec-light">No</span>
+                          <span class="bodySmall text-ec-light ">Allownces</span>
+                        </div>
+                      </td>
+                      <td>
+                        <div class="d-flex">
+                          <a href="javascript:;" class="text-ec-light text-decoration-none m-auto" data-action="open-admin-modal">
+                              <span class="icon-ec-edit" data-action="editTimeSheet"></span>
+                          </a>
+                        </div>
+                      </td>
+                    </tr>
+                </tbody>
+            </table>              
+          </div>
+        </div>
+        <div class="popup" id="popup">
+          <div data-popup="inner">
+            <div class="admin-modal d-none" id="keepDiscardChanges">
+              <div class="d-flex flex-column gap-48">
+                <h2 class="px-4 text-center">Are you sure you want to discard changes?</h2>
+                <div class="d-flex gap-24 justify-content-between">
+                  <a href="javascript:;" class="ec-secondary-btn" data-action="">
+                    <span class="bodySmallBold text-primary-dark">No, keep editing</span>
+                  </a>
+                  <a href="javascript:;" class="es-button bodyBold text-white text-decoration-none d-inline-flex w-159-5">
+                    Yes, discard
+                  </a>
+                </div>
+              </div>
+            </div>
+            <div class="admin-modal d-none" id="activateDeactivateEmployee">
+              <div class="d-flex flex-column gap-48">
+                <h2 class="px-4 text-center">Are you sure you want to deactivate this employee?</h2>
+                <p class="body text-center">Name Name</p>
+                <div class="d-flex gap-24 justify-content-between">
+                  <a href="javascript:;" class="ec-secondary-btn" data-action="close-admin-modal">
+                    <span class="bodySmallBold text-primary-dark">Cancel</span>
+                  </a>
+                  <a href="javascript:;" class="es-button bodyBold text-white text-decoration-none d-inline-flex w-159-5"> Deactivate </a>
+                </div>
+              </div>
+            </div>
+            <div class="admin-modal d-none" id="resendPasswordEmployee">
+              <div class="d-flex flex-column gap-48">
+                <h2 class="px-5 text-center">Are you sure you want to resend password for</h2>
+                <p class="body text-center">Name Name</p>
+                <div class="d-flex gap-24 justify-content-between">
+                  <a href="javascript:;" class="ec-secondary-btn" data-action="close-admin-modal">
+                    <span class="bodySmallBold text-primary-dark">Cancel</span>
+                  </a>
+                  <a href="javascript:;" class="es-button bodyBold text-white text-decoration-none d-inline-flex w-159-5"> Send </a>
+                </div>
+              </div>
+            </div>
+            <div class="admin-modal edit-timesheet-modal d-none" id="editTimesheetEmployee">
+              <h2><span class="icon-ec-calendar"></span><span>Saturday, 1 Nov</span></h2>
+              <div class="edit-timesheet-modal__inner">
+                <div class="timeCard">
+                  <div class="timeCard__heading">
+                    <h3 class="h3 text-primary-dark d-flex gap-8"><span class="icon-ec-travel-car"></span><span>Travel</span></h3>
+                    <p class="d-flex gap-2"><span class="bodySmallBold">1:45hrs</span><span class="bodySmall">05:45 - 07:30</span></p>
+                  </div>
+                  <div class="d-flex gap-32">
+                    <div class="time-picker">
+                      <p class="bodySmallBold">Start time</p>
+                      <div class="d-flex gap-8" id="addStartTimeTravel"></div>
+                      <input id="addStartTimeTravel_hide" type="hidden" value="" />
+                    </div>
+                    <div class="time-picker">
+                      <p class="bodySmallBold">Finish time</p>
+                      <div class="d-flex gap-8" id="addEndTimeTravel"></div>
+                      <input id="addEndTimeTravel_hide" type="hidden" value="" />                      
+                    </div>
+                    <div class="">
+                      <div class="flex-grow-1 d-flex flex-column gap-8">
+                          <label for="employee-travel-rate" class="text-primary-dark">
+                            <span class="bodySmallBold">Hourly Rate </span>
+                          </label>
+                          <div class="d-flex flex-column gap-8">
+                              <select class="body ec-select text-primary-dark" aria-label="Select Category">
+                                  <option value="">1.0</option>
+                                  <option value="">2.0</option>
+                                  <option value="">3.0</option>
+                              </select>
+                              <span class="text-invalid bodySmallBold"></span>
+                          </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="timeCard">
+                  <div class="timeCard__heading">
+                    <h3 class="h3 text-primary-dark d-flex gap-8"><span class="icon-ec-location-dot"></span><span>Site</span></h3>
+                    <p class="d-flex gap-2"><span class="bodySmallBold">1:45hrs</span><span class="bodySmall">05:45 - 07:30</span></p>
+                  </div>
+                  <div class="d-flex gap-32">
+                    <div class="d-flex flex-column gap-8 flex-grow-1">
+                      <label for="site-address" class="text-primary-dark">
+                        <span class="bodySmallBold">Site Address</span>
+                      </label>
+                      <div class="d-flex flex-column gap-8">
+                        <input type="text" id="site-address" class="form-control body padding-trbl-16" aria-required="true" aria-describedby="siteAddress" placeholder="Enter site address" required="">
+                      </div>
+                    </div>
+                    <div class="d-flex flex-column gap-8">
+                      <label for="escalatorTest" class="text-primary-dark">
+                        <span class="bodySmallBold">Escalator test?</span>
+                      </label>
+                      <div class="form-check form-switch mt-4 text-primary-dark">
+                        <input
+                          class="form-check-input"
+                          type="checkbox"
+                          role="switch"
+                          id="escalatorTest"
+                          aria-label="Did you perform an escalator test?"
+                        />
+                      </div>
+                    </div>
+                    <div class="time-picker">
+                      <p class="bodySmallBold">Start time</p>
+                      <div class="d-flex gap-8" id="addStartTimeSite"></div>
+                      <input id="addStartTimeSite_hide" type="hidden" value="" />
+                    </div>
+                    <div class="time-picker">
+                      <p class="bodySmallBold">Finish time</p>
+                      <div class="d-flex gap-8" id="addEndTimeSite"></div>
+                      <input id="addEndTimeSite_hide" type="hidden" value="" />                      
+                    </div>
+                    <div class="">
+                      <div class="flex-grow-1 d-flex flex-column gap-8">
+                          <label for="employee-travel-rate" class="text-primary-dark">
+                            <span class="bodySmallBold">Hourly Rate </span>
+                          </label>
+                          <div class="d-flex flex-column gap-8">
+                              <select class="body ec-select text-primary-dark" aria-label="Select Category">
+                                  <option value="">1.0</option>
+                                  <option value="">2.0</option>
+                                  <option value="">3.0</option>
+                              </select>
+                              <span class="text-invalid bodySmallBold"></span>
+                          </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="timeCard">
+                  <div class="timeCard__heading">
+                    <h3 class="h3 text-primary-dark d-flex gap-8"><span class="icon-ec-sickness"></span><span>Sickness</span></h3>
+                  </div>
+                  <div class="d-flex gap-48">
+                    <div class="d-flex gap-16 align-itmes-center">
+                      <label class="form-check-label body" for="half-day-sickness"> Half Day </label>
+                      <input class="form-check-input mt-0" type="radio" name="sickness" id="half-day-sickness" value="half-day-sickness" />
+                    </div>
+                    <div class="d-flex gap-16 align-itmes-center">
+                      <label class="form-check-label body" for="full-day-sickness"> Full Day </label>
+                      <input class="form-check-input mt-0" type="radio" name="sickness" id="full-day-sickness" value="full-day-sickness" />
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="ms-auto d-flex gap-32 flex-column">
+                  <div class="d-flex gap-24">
+                    <a href="javascript:;" class="ec-secondary-btn w-auto" data-action="close-admin-modal">
+                        <span class="bodySmallBold text-primary-dark">Cancel</span>
+                    </a>
+                    <a href="javascript:;" class="es-button bodyBold text-white text-decoration-none d-inline-flex"> Save changes </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </main>
+      <!-- main -->
+    </div>
+    <!-- wrapper -->
+    <script src="../dist/vendors/jQuery/jquery.min.js"></script>
+    <script src="../dist/vendors/bootstrap-5.3.3/js/bootstrap.bundle.min.js"></script>
+    <script src="../dist/vendors/owlcarousel/dist/owl.carousel.min.js"></script>
+    <script src="../dist/vendors/jquerySimpleTimepicker/jquery.simpletimepicker.js"></script>
+    <script src="../dist/js/scripts.min.js"></script>
+    <script>
+      /* Table Sorting Function */
+      function sortTable(columnIndex) {
+          const table = document.getElementById("tableBody");
+          const rows = Array.from(table.rows);
+          const isAscending = table.getAttribute("data-sort-order") === "asc";
+
+          rows.sort((rowA, rowB) => {
+              const cellA = rowA.cells[columnIndex].textContent.trim().toLowerCase();
+              const cellB = rowB.cells[columnIndex].textContent.trim().toLowerCase();
+              
+              if (cellA < cellB) return isAscending ? -1 : 1;
+              if (cellA > cellB) return isAscending ? 1 : -1;
+              return 0;
+          });
+
+          // Update table order and append sorted rows
+          table.setAttribute("data-sort-order", isAscending ? "desc" : "asc");
+          table.innerHTML = "";
+          rows.forEach(row => table.appendChild(row));
+      }
+    </script>
+    <script>
+      $(document).ready(function () {
+        // Common initialization function for time pickers
+        function initializeTimePicker(startSelector, endSelector, startOutput, endOutput) {
+          $(startSelector).simpleTimePicker({
+            css: "body timepicker-dropdown",
+            output: startOutput,
+            interval: 15,
+            onSelect: function (el, time) {
+              $(endSelector).simpleTimePicker("setMin", time);
+            },
+          });
+
+          $(endSelector).simpleTimePicker({
+            css: "body timepicker-dropdown",
+            output: endOutput,
+            interval: 15,
+            onSelect: function (el, time) {
+              $(startSelector).simpleTimePicker("setMax", time);
+            },
+          });
+        }
+
+        // Initialize time pickers for travel
+        initializeTimePicker("#addStartTimeTravel", "#addEndTimeTravel", "#addStartTimeTravel_hide", "#addEndTimeTravel_hide");
+
+        // Initialize time pickers for break
+        initializeTimePicker("#addStartTimeBreak", "#addEndTimeBreak", "#addStartTimeBreak_hide", "#addEndTimeBreak_hide");
+
+        // Initialize time pickers for break
+        initializeTimePicker("#addStartTimeSite", "#addEndTimeSite", "#addStartTimeSite_hide", "#addEndTimeSite_hide");
+      });
+    </script>
+  </body>
+</html>

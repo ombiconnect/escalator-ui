@@ -1,0 +1,33 @@
+/**************************************************
+* Submit Modal 
+***************************************************/
+.edit-timesheet-modal {
+  background-color: var(--White);
+  border-radius: 4px;
+  max-width: 1120px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  &__inner {
+    background-color: var(--EC---Background);
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+    height: 350px;
+    overflow-y: scroll;
+  }
+  .timeCard {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    &__heading {
+      display: flex;
+      justify-content: space-between;
+      padding: 16px;
+      background-color: var(--EC---Blue---Outline);
+      border-radius: 4px;
+    }
+  }
+}

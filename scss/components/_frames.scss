@@ -1,0 +1,20 @@
+/**************************************************
+* Frames  
+***************************************************/
+.frame-30 {
+  display: flex;
+  padding: 32px 0px;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  align-self: stretch;
+}
+
+.frame-29 {
+  display: flex;
+  padding: 56px 24px;
+  flex-direction: column;
+  gap: 56px;
+  flex: 1 0 0;
+  align-self: stretch;
+}

@@ -1,0 +1,57 @@
+/*
+* Theme Name: Escalator
+* Description: Spect3D Template
+* Version: 1.0
+*/
+
+// Bootstrap Full Import
+@import "../../node_modules/bootstrap/scss/bootstrap";
+
+// Utilities
+@import "utilities/variables";
+@import "utilities/utilities";
+@import "utilities/mixing";
+@import "utilities/backgrounds";
+@import "utilities/animations";
+
+// Base
+@import "base/reset";
+@import "base/fonts";
+@import "base/ec-icons";
+@import "base/base";
+@import "base/typography";
+
+// Block
+@import "blocks/sidebar";
+@import "blocks/main-content";
+
+// Components
+@import "components/buttons";
+@import "components/frames";
+@import "components/calendar";
+@import "components/logged-time";
+@import "components/spacer";
+@import "components/add-time";
+@import "components/add-time-travel";
+@import "components/timepicker";
+@import "components/messages";
+@import "components/logged-item";
+@import "components/popup";
+@import "components/submit-modal";
+@import "components/ec-table";
+@import "components/admin-modals";
+@import "components/pagination";
+@import "components/timesheet-slider";
+@import "components/tooltip";
+@import "components/edit-timesheet-modal";
+@import "components/loader";
+@import "components/page-not-found";
+
+// Forms
+@import "form/form-switch";
+@import "form/form-components";
+@import "form/custom-select";
+
+// Sections
+
+// Pages

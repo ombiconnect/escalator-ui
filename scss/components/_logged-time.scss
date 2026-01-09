@@ -1,0 +1,16 @@
+/**************************************************
+* Logged Time  
+***************************************************/
+.logged-time {
+  padding: 0px 16px;
+  &__inner {
+    height: 430px;
+    max-height: 500px;
+    overflow-y: scroll;
+    padding-right: 8px;
+
+    &.opacity-05 {
+      opacity: 0.5;
+    }
+  }
+}

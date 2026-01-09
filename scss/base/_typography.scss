@@ -1,0 +1,123 @@
+/*********************************
+*   Typography Settings 
+*   Heading, font-weight,
+*   Text Colors, Letter spacing
+**********************************/
+
+h1 {
+  /* h1 */
+  font-family: $font-jakarta-semibold;
+  font-size: 30px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: 120%; /* 36px */
+  letter-spacing: -0.3px;
+}
+
+h2,
+.h2 {
+  /* h2 */
+  font-family: $font-jakarta-bold;
+  font-size: 20px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 120%; /* 24px */
+  letter-spacing: -0.2px;
+}
+
+.h3 {
+  /* H3 */
+  font-family: $ivy-style-sans;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: 120%; /* 19.2px */
+  letter-spacing: -0.16px;
+}
+
+.body {
+  /* Body */
+  font-family: $font-jakarta-regular;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 120%; /* 19.2px */
+  letter-spacing: -0.016px;
+}
+.bodyBold {
+  /* Body Bold */
+  font-family: $font-jakarta-bold;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 120%; /* 19.2px */
+  letter-spacing: -0.176px;
+}
+
+.bodySmallBold {
+  /* Body Small Bold */
+  font-family: $font-jakarta-bold;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 120%; /* 16.8px */
+  letter-spacing: -0.014px;
+}
+
+.bodySmall {
+  /* Body Small */
+  font-family: $font-jakarta-regular;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 120%;
+  letter-spacing: -0.014px;
+}
+
+.bodyExtraSmall {
+  /* Body Extra Small */
+  font-family: $font-jakarta-regular;
+  font-size: 12px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 130%; /* 15.6px */
+  letter-spacing: -0.012px;
+}
+
+/************************************
+* Text Colors
+*************************************/
+.text-primary-dark {
+  color: var(--EC---Blue---Dark);
+}
+
+.text-primary-light {
+  color: var(--EC---Blue---Light);
+}
+
+.text-invalid {
+  color: var(--Message---Danger---Text);
+}
+
+.text-ec-warning {
+  color: var(--Message---Warning---Text);
+}
+.text-ec-success {
+  color: var(--Message---Positive---Text);
+}
+.text-ec-light {
+  color: var(--EC---Light);
+}
+/************************************
+* Font Weight
+*************************************/
+.fw-700 {
+  font-weight: 700;
+}
+
+/************************************
+* Line Height
+*************************************/
+.lh-1 {
+  line-height: 1;
+}

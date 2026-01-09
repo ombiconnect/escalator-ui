@@ -1,0 +1,56 @@
+/**************************************************
+* Timesheet Slider  
+***************************************************/
+.timesheet-slider {
+  padding: 0px 60px;
+
+  &.full-holiday {
+    .owl-stage-outer {
+      .owl-stage {
+        width: 100% !important;
+        .owl-item {
+          width: 100% !important;
+        }
+      }
+    }
+  }
+  &__item {
+    padding: 16px 0px;
+    background-color: var(--EC---Background);
+    min-width: 95px;
+    .icon-ec-travel-car,
+    .icon-ec-location-dot,
+    .icon-ec-breakfast {
+      font-size: 12px;
+    }
+  }
+  .es-button {
+    width: 40px;
+    height: 40px;
+  }
+  .owl-nav {
+    display: flex;
+    justify-content: space-between;
+    .disabled {
+      .es-button {
+        background: var(--EC---Background);
+        .icon-ec-left-arrow,
+        .icon-ec-right-arrow {
+          color: var(--EC---Blue---Light);
+        }
+      }
+    }
+    .owl-prev {
+      position: absolute;
+      left: 0;
+      top: 50%;
+      transform: translateY(-50%);
+    }
+    .owl-next {
+      position: absolute;
+      right: 0;
+      top: 50%;
+      transform: translateY(-50%);
+    }
+  }
+}

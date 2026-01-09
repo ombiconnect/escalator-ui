@@ -1,0 +1,16 @@
+/**************************************
+*
+* Mixings
+*
+***************************************/
+
+/* Restrict number of lines */
+@mixin truncate-lines($lines: 3) {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  -webkit-line-clamp: $lines;
+  line-clamp: $lines;
+}
+// use: @include truncate-lines(3);

@@ -1,0 +1,29 @@
+/**************************************************
+* Submit Modal 
+***************************************************/
+.submit-modal {
+  background-color: var(--White);
+  border-radius: 4px;
+  max-width: 522px;
+  margin: 0 auto;
+  [class^="icon-ec"],
+  [class*=" icon-ec"] {
+    font-size: 14px;
+  }
+  &__date {
+    &-wrapper {
+      border: 1px solid var(--EC---Blue---Outline);
+    }
+  }
+  .ec-secondary-btn,
+  .es-button {
+    max-width: 135.5px;
+  }
+  ol {
+    list-style: decimal;
+    padding-left: 24px;
+    li {
+      margin-bottom: 16px;
+    }
+  }
+}

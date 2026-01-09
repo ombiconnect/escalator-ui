@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+    <title>Escalator</title>
+    <!-- <link rel="icon" type="image/x-icon" href="../dist/images/favicon.png" /> -->
+    <link type="text/css" href="../dist/css/styles.min.css" rel="stylesheet" />
+  </head>
+
+  <body>
+    <div class="wrapper">
+      <main>
+        <div class="admin-container d-flex">
+          <div class="sidebar">
+            <div class="d-flex flex-column gap-32">
+              <a href="javascript:;" class="sidebar__logo" aria-label="Logo">
+                <img src="./images/Artwork-white.svg" alt="Logo" />
+              </a>
+              <nav class="sidebar__nav" aria-label="Sidebar Navigation">
+                <a href="employee-list.html" class="bodyBold sidebar__nav-item text-white" aria-current="page" aria-label="People">
+                 <span class="icon-ec-people" aria-hidden="true"></span>
+                 <span>People</span>                  
+                </a>
+                <a href="employee-timesheet.html" class="bodyBold sidebar__nav-item text-white" aria-label="Timesheets">
+                 <span class="icon-ec-timeshieet" aria-hidden="true"></span>
+                 <span>Timesheets</span>                 
+                </a>
+                <a href="employee-payroll.html" class="bodyBold sidebar__nav-item text-white active" aria-label="Payroll">
+                 <span class="icon-ec-payroll" aria-hidden="true"></span>
+                 <span>Payroll</span> 
+                </a>
+                <a href="settings.html" class="bodyBold sidebar__nav-item text-white" aria-label="Settings">
+                 <span class="icon-ec-settings" aria-hidden="true"></span>
+                 <span>Settings</span>
+                </a>
+              </nav>
+            </div>
+            <div class="d-flex flex-column gap-32">
+                <div class="padding-lr-28 d-flex flex-column gap-8">
+                  <p class="bodyBold text-white">Kate Jarrett</p>
+                  <p class="bodyExtraSmall text-white">kate@theescalatorcompany.com</p>
+                </div>
+                <div class="sidebar__logout">
+                  <a href="javascript:;" class="sidebar__logout-link bodyBold text-white">
+                      <span class="icon-ec-logout"></span>
+                      <span>Logout</span> </a>
+                  </a>
+                </div>
+            </div>
+          </div>
+          <div class="main-content">
+            <header class="header">
+              <h1>Payroll</h1>
+            </header>
+            <div class="search-form">
+              <div class="d-flex flex-column gap-16">
+                <h2 class="text-primary-dark">Week Commencing</h2>
+                <div class="d-flex gap-8 align-items-center">
+                    <p class="search-form__calendar padding-trbl-12 d-flex gap-8 align-items-center bg-ec-background">
+                        <span class="icon-ec-calendar"></span>
+                        <span class="bodySmall text-primary-dark" id="calendar__date">Friday, 24 Jan, 2025</span>
+                    </p>
+                    <a href="javascript:;" class="d-flex gap-8 text-decoration-none align-items-center "> 
+                        <div class="es-button bodyBold text-white text-decoration-none d-inline-flex">                        
+                          <span class="icon-ec-left-arrow"></span> 
+                        </div>
+                    </a>
+                    <a href="javascript:;" class="d-flex gap-8 text-decoration-none align-items-center"> 
+                        <div class="es-button bodyBold text-white text-decoration-none d-inline-flex">                        
+                          <span class="icon-ec-right-arrow"></span> 
+                        </div>
+                    </a>
+                </div>
+              </div>
+              <form method="get" id="employeeForm" action="" class="ms-auto">
+                <div class="table-controls">
+                    <div class="entries-selector">
+                        <span class="bodySmallBold">Show</span>
+                        <select name="PageSize" onchange="this.form.submit()" class="bodySmall">
+                          <option value="10" selected="selected">10</option>
+                          <option value="25">25</option>
+                          <option value="50">50</option>
+                        </select>
+                        <span class="bodySmallBold">entries</span>                      
+                    </div>
+                    <div class="search-box__wrapper">
+                      <input type="search" name="SearchTerm" class="bodySmall search-box" placeholder="Search">
+                      <span class="icon-ec-search"></span>
+                    </div>
+                </div>
+              </form>
+            </div>
+            <table class="ec-table table">
+              <thead>
+                <tr>
+                    <th scope="col" onclick="sortTable(0)" style="cursor: pointer;">
+                      <div class="d-flex align-items-center">
+                        <span class="bodySmall fw-700">Name</span> <span class="icon-ec-order"></span>
+                      </div>
+                    </th>
+                    <th scope="col">
+                      <div class="d-flex align-items-center">
+                        <span class="bodySmall fw-700">Basic</span> 
+                      </div>
+                    </th>
+                    <th scope="col" class="bodySmall fw-700">Travel</th>
+                    <th scope="col" class="bodySmall fw-700">1.3</th>
+                    <th scope="col" class="bodySmall fw-700">1.5</th>
+                    <th scope="col" class="bodySmall fw-700">2.0</th>
+                    <th scope="col" class="bodySmall fw-700">Allowances</th>
+                </tr>
+              </thead>
+              <tbody id="tableBody" data-sort-order="desc">
+                  <tr>
+                      <td><span class="bodySmall text-primary-dark">Name Name</span></td>
+                      <td><span class="bodySmall text-primary-dark">39</span></td>
+                      <td><span class="bodySmall text-primary-dark">3.25</span></td>
+                      <td><span class="bodySmall text-primary-dark">0:30</span></td>
+                      <td><span class="bodySmall text-primary-dark">8:75</span></td>
+                      <td><span class="bodySmall text-primary-dark">8:75</span></td>
+                      <td><span class="bodySmall text-primary-dark">&pound;120</span></td>
+                  </tr>
+                  <tr>
+                      <td><span class="bodySmall text-primary-dark">Abc</span></td>
+                      <td><span class="bodySmall text-primary-dark">39</span></td>
+                      <td><span class="bodySmall text-primary-dark">3.25</span></td>
+                      <td><span class="bodySmall text-primary-dark">0:30</span></td>
+                      <td><span class="bodySmall text-primary-dark">8:75</span></td>
+                      <td><span class="bodySmall text-primary-dark">8:75</span></td>
+                      <td><span class="bodySmall text-primary-dark">&pound;120</span></td>
+                  </tr>
+                  <tr>
+                      <td><span class="bodySmall text-primary-dark">Xyz</span></td>
+                      <td><span class="bodySmall text-primary-dark">39</span></td>
+                      <td><span class="bodySmall text-primary-dark">3.25</span></td>
+                      <td><span class="bodySmall text-primary-dark">0:30</span></td>
+                      <td><span class="bodySmall text-primary-dark">8:75</span></td>
+                      <td><span class="bodySmall text-primary-dark">8:75</span></td>
+                      <td><span class="bodySmall text-primary-dark">&pound;120</span></td>
+                  </tr>
+              </tbody>
+              <tfoot>
+                <tr>
+                  <td colspan="7">
+
+                    <div class="pagination d-flex align-items-center justify-content-between padding-trbl-16">
+
+                      <a href="javascript:;" class="d-flex gap-8 text-decoration-none align-items-center "> 
+                        <div class="es-button bodyBold text-white text-decoration-none d-inline-flex">                        
+                          <span class="icon-ec-left-arrow"></span> 
+                        </div>
+                        <span class="bodySmallBold text-primary-dark">Previous</span>
+                      </a>
+
+                      <div class="d-flex gap-1">
+                        <a href="javascript:;" class="ec-secondary-btn active text-decoration-none w-auto">
+                          <span class="bodySmallBold text-primary-dark padding-trbl-8">1</span>
+                        </a>
+                        <a href="javascript:;" class="ec-secondary-btn text-decoration-none w-auto">
+                          <span class="bodySmallBold text-primary-dark padding-trbl-8">2</span>
+                        </a>
+                        <div href="javascript:;" class="d-flex align-items-center">
+                          <span class="bodySmallBold text-primary-dark">...</span>
+                        </div>
+                        <a href="javascript:;" class="ec-secondary-btn text-decoration-none w-auto">
+                          <span class="bodySmallBold text-primary-dark padding-trbl-8">5</span>
+                        </a>
+                        <a href="javascript:;" class="ec-secondary-btn text-decoration-none w-auto">
+                          <span class="bodySmallBold text-primary-dark padding-trbl-8">6</span>
+                        </a>
+                      </div>
+                      <a href="javascript:;" class="d-flex gap-8 text-decoration-none align-items-center"> 
+                        <span class="bodySmallBold text-primary-dark">Next</span>
+                        <div class="es-button bodyBold text-white text-decoration-none d-inline-flex">                        
+                          <span class="icon-ec-right-arrow"></span> 
+                        </div>
+                      </a>
+                  </div>
+                  </td>
+                </tr>
+              </tfoot>
+          </table>
+          </div>
+        </div>
+      </main>
+      <!-- main -->
+    </div>
+    <!-- wrapper -->
+    <script src="../dist/vendors/jQuery/jquery.min.js"></script>
+    <script src="../dist/vendors/bootstrap-5.3.3/js/bootstrap.bundle.min.js"></script>
+    <script src="../dist/js/scripts.min.js"></script>
+    <script>
+      /* Table Sorting Function */
+      function sortTable(columnIndex) {
+          const table = document.getElementById("tableBody");
+          const rows = Array.from(table.rows);
+          const isAscending = table.getAttribute("data-sort-order") === "asc";
+
+          rows.sort((rowA, rowB) => {
+              const cellA = rowA.cells[columnIndex].textContent.trim().toLowerCase();
+              const cellB = rowB.cells[columnIndex].textContent.trim().toLowerCase();
+              
+              if (cellA < cellB) return isAscending ? -1 : 1;
+              if (cellA > cellB) return isAscending ? 1 : -1;
+              return 0;
+          });
+
+          // Update table order and append sorted rows
+          table.setAttribute("data-sort-order", isAscending ? "desc" : "asc");
+          table.innerHTML = "";
+          rows.forEach(row => table.appendChild(row));
+      }
+  </script>
+  </body>
+</html>

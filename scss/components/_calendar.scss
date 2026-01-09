@@ -1,0 +1,56 @@
+/**************************************************
+* Calendar  
+***************************************************/
+.calendar {
+  padding: 16px 0px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  background: var(--EC-Blue-Gradient);
+  &__title {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    padding: 0px 16px;
+  }
+  &__week {
+    padding: 0px 16px;
+    display: flex;
+    justify-content: space-between;
+    .bodySmallBold {
+      text-transform: uppercase;
+    }
+    .owl-nav {
+      display: flex;
+      gap: 12px;
+      justify-content: flex-end;
+      position: absolute;
+      top: -66px;
+      right: 16px;
+      .ec-arrow-btn {
+        display: flex;
+        [class^="icon-ec"],
+        [class*=" icon-ec"] {
+          margin: auto;
+        }
+      }
+      .disabled {
+        opacity: 0.4;
+        &:hover {
+          cursor: not-allowed;
+        }
+      }
+    }
+  }
+  &__hours {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0px 16px;
+  }
+  .icon-ec-calendar-v1 {
+    &:before {
+      font-size: 16px;
+    }
+  }
+}

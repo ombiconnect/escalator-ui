@@ -1,0 +1,30 @@
+/**************************************************
+* Travel, Break, Site Popup design CSS
+***************************************************/
+.add-time-travel,
+.add-time-break,
+.add-time-site,
+.add-time-holiday,
+.add-time-sickness,
+.add-time-unpaid-leave,
+.add-time-standby {
+  width: 100%;
+  background-color: var(--White);
+  padding: 0px 16px;
+  position: absolute;
+  bottom: -100%;
+  min-height: 490px;
+  transition: bottom 0.8s ease-out;
+  z-index: 1;
+  overflow-y: scroll;
+  &.open {
+    bottom: 0px;
+    // animation: slideUp 0.8s ease-out;
+  }
+  &__inner {
+    padding: 32px 0px;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+  }
+}

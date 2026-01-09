@@ -1,0 +1,54 @@
+/**************************************************
+* Tooltip
+***************************************************/
+.ec-tooltip {
+  position: relative;
+  display: inline-block;
+  border-bottom: 1px dotted var(--White);
+  height: 24px;
+  width: 24px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.ec-tooltip .ec-tooltiptext {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  visibility: hidden;
+  width: 135px;
+  background-color: var(--White);
+  color: var(--EC---Blue---Dark);
+  text-align: center;
+  border-radius: 4px;
+  padding: 8px 12px 8px 8px;
+  position: absolute;
+  z-index: 1;
+  bottom: 125%;
+  left: 50%;
+  margin-left: -60px;
+  opacity: 0;
+  transition: opacity 0.3s;
+  box-shadow: 0px 2px 7px 0px rgba(0, 0, 0, 0.12);
+  [class^="icon-ec"],
+  [class*=" icon-ec"] {
+    font-size: 16px;
+  }
+}
+
+.ec-tooltip .ec-tooltiptext::after {
+  content: "";
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  margin-left: -5px;
+  border-width: 5px;
+  border-style: solid;
+  border-color: #fff transparent transparent transparent;
+}
+
+.ec-tooltip:hover .ec-tooltiptext {
+  visibility: visible;
+  opacity: 1;
+}
